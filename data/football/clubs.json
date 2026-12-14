@@ -4,6 +4,8 @@
         "sport": "Football",
         "name": "Arsenal",
         "league": "Women's Super League",
+        "tier": 1,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/womens-super-league-1/arsenal_women.webp"
@@ -30,6 +32,8 @@
         "sport": "Football",
         "name": "Aston Villa",
         "league": "Women's Super League",
+        "tier": 1,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/womens-super-league-1/aston_villa_women.webp"
@@ -56,6 +60,8 @@
         "sport": "Football",
         "name": "Brighton & Hove Albion",
         "league": "Women's Super League",
+        "tier": 1,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/womens-super-league-1/brighton_women.webp"
@@ -82,6 +88,8 @@
         "sport": "Football",
         "name": "Chelsea",
         "league": "Women's Super League",
+        "tier": 1,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/womens-super-league-1/chelsea_women.webp"
@@ -108,6 +116,8 @@
         "sport": "Football",
         "name": "Everton",
         "league": "Women's Super League",
+        "tier": 1,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/womens-super-league-1/everton_women.webp"
@@ -134,6 +144,8 @@
         "sport": "Football",
         "name": "Leicester City",
         "league": "Women's Super League 2",
+        "tier": 2,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/womens-super-league-1/leicester_women.webp"
@@ -160,6 +172,8 @@
         "sport": "Football",
         "name": "Liverpool",
         "league": "Women's Super League",
+        "tier": 1,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/womens-super-league-1/liverpool_women.webp"
@@ -186,6 +200,8 @@
         "sport": "Football",
         "name": "London City Lionesses",
         "league": "Women's Super League",
+        "tier": 1,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/womens-super-league-1/london_city_lionesses.webp"
@@ -212,6 +228,8 @@
         "sport": "Football",
         "name": "Manchester City",
         "league": "Women's Super League",
+        "tier": 1,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/womens-super-league-1/man_city_women.webp"
@@ -238,6 +256,8 @@
         "sport": "Football",
         "name": "Manchester United",
         "league": "Women's Super League",
+        "tier": 1,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/womens-super-league-1/man_united_women.webp"
@@ -264,6 +284,8 @@
         "sport": "Football",
         "name": "Tottenham Hotspur",
         "league": "Women's Super League",
+        "tier": 1,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/womens-super-league-1/tottenham_women.webp"
@@ -290,6 +312,8 @@
         "sport": "Football",
         "name": "West Ham United",
         "league": "Women's Super League",
+        "tier": 1,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/womens-super-league-1/west_ham_women.webp"
@@ -316,6 +340,8 @@
         "sport": "Football",
         "name": "Birmingham City",
         "league": "Women's Super League",
+        "tier": 1,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/womens-super-league-2/birmingham_city_women.webp"
@@ -342,6 +368,8 @@
         "sport": "Football",
         "name": "Bristol City",
         "league": "Women's Super League 2",
+        "tier": 2,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/womens-super-league-2/bristol_city_women.webp"
@@ -368,6 +396,8 @@
         "sport": "Football",
         "name": "Charlton Athletic",
         "league": "Women's Super League",
+        "tier": 1,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/womens-super-league-2/charlton_women.webp"
@@ -394,6 +424,8 @@
         "sport": "Football",
         "name": "Crystal Palace",
         "league": "Women's Super League",
+        "tier": 1,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/womens-super-league-2/crystal_palace_women.webp"
@@ -420,6 +452,8 @@
         "sport": "Football",
         "name": "Durham",
         "league": "Women's Super League 2",
+        "tier": 2,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/womens-super-league-2/durham_women.webp"
@@ -446,6 +480,8 @@
         "sport": "Football",
         "name": "Ipswich Town",
         "league": "Women's Super League 2",
+        "tier": 2,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/womens-super-league-2/ipswich_town_women.webp"
@@ -472,6 +508,8 @@
         "sport": "Football",
         "name": "Newcastle United",
         "league": "Women's Super League 2",
+        "tier": 2,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/womens-super-league-2/newcastle_united_women.webp"
@@ -498,6 +536,8 @@
         "sport": "Football",
         "name": "Nottingham Forest",
         "league": "Women's Super League 2",
+        "tier": 2,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/womens-super-league-2/nottingham_forest_women.webp"
@@ -524,6 +564,8 @@
         "sport": "Football",
         "name": "Portsmouth",
         "league": "FA Women's National League - Southern Premier Division",
+        "tier": 3,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/womens-super-league-2/portsmouth_women.webp"
@@ -550,6 +592,8 @@
         "sport": "Football",
         "name": "Sheffield United",
         "league": "Women's Super League 2",
+        "tier": 2,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/womens-super-league-2/sheffield_united_women.webp"
@@ -576,6 +620,8 @@
         "sport": "Football",
         "name": "Southampton",
         "league": "Women's Super League 2",
+        "tier": 2,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/womens-super-league-2/southampton_women.webp"
@@ -602,6 +648,8 @@
         "sport": "Football",
         "name": "Sunderland A.F.C.",
         "league": "Women's Super League 2",
+        "tier": 2,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/womens-super-league-2/sunderland_afc_women.webp"
@@ -628,6 +676,8 @@
         "sport": "Football",
         "name": "Burnley",
         "league": "Women's Super League 2",
+        "tier": 2,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-northern-premier-division/burnley_women.webp"
@@ -654,6 +704,8 @@
         "sport": "Football",
         "name": "Derby County",
         "league": "FA Women's National League - Northern Premier Division",
+        "tier": 3,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-northern-premier-division/derby_county_women.webp"
@@ -679,7 +731,9 @@
         "id": 27,
         "sport": "Football",
         "name": "Halifax",
-        "league": "FA Women's National League - Northern Premier Division",
+        "league": "FA Women's National League - Division One North",
+        "tier": 4,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-northern-premier-division/halifax_women.webp"
@@ -706,6 +760,8 @@
         "sport": "Football",
         "name": "Hull City",
         "league": "FA Women's National League - Northern Premier Division",
+        "tier": 3,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-northern-premier-division/hull_city_women.webp"
@@ -732,6 +788,8 @@
         "sport": "Football",
         "name": "Liverpool Feds",
         "league": "FA Women's National League - Northern Premier Division",
+        "tier": 3,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-northern-premier-division/liverpool_feds_women.webp"
@@ -758,6 +816,8 @@
         "sport": "Football",
         "name": "Loughborough Lightning",
         "league": "FA Women's National League - Northern Premier Division",
+        "tier": 3,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-northern-premier-division/loughborough_lightning_women.webp"
@@ -784,6 +844,8 @@
         "sport": "Football",
         "name": "Middlesbrough",
         "league": "FA Women's National League - Northern Premier Division",
+        "tier": 3,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-northern-premier-division/middlesbrough_women.webp"
@@ -810,6 +872,8 @@
         "sport": "Football",
         "name": "Rugby Borough",
         "league": "FA Women's National League - Northern Premier Division",
+        "tier": 3,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-northern-premier-division/rugby_borough_women.webp"
@@ -835,7 +899,9 @@
         "id": 33,
         "sport": "Football",
         "name": "Sporting Khalsa",
-        "league": "FA Women's National League - Northern Premier Division",
+        "league": "FA Women's National League - Division One Midlands",
+        "tier": 4,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-northern-premier-division/sporting_khalsa_women.webp"
@@ -862,6 +928,8 @@
         "sport": "Football",
         "name": "Stoke City",
         "league": "FA Women's National League - Northern Premier Division",
+        "tier": 3,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-northern-premier-division/stoke_city_women.webp"
@@ -888,6 +956,8 @@
         "sport": "Football",
         "name": "West Bromwich Albion",
         "league": "FA Women's National League - Northern Premier Division",
+        "tier": 3,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-northern-premier-division/west_bromwich_albion_women.webp"
@@ -914,6 +984,8 @@
         "sport": "Football",
         "name": "Wolverhampton Wanderers",
         "league": "Women's Super League 2",
+        "tier": 2,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-northern-premier-division/wolverhampton_wanderers_women.webp"
@@ -940,6 +1012,8 @@
         "sport": "Football",
         "name": "AFC Bournemouth",
         "league": "FA Women's National League - Southern Premier Division",
+        "tier": 3,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-southern-premier-division/afc_bournemouth_women.webp"
@@ -966,6 +1040,8 @@
         "sport": "Football",
         "name": "AFC Wimbledon",
         "league": "FA Women's National League - Southern Premier Division",
+        "tier": 3,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-southern-premier-division/afc_wimbledon_women.webp"
@@ -991,7 +1067,9 @@
         "id": 39,
         "sport": "Football",
         "name": "Billericay Town",
-        "league": "FA Women's National League - Southern Premier Division",
+        "league": "FA Women's National League - Division One South East",
+        "tier": 4,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-southern-premier-division/billericay_town_women.webp"
@@ -1018,6 +1096,8 @@
         "sport": "Football",
         "name": "Cheltenham Town",
         "league": "FA Women's National League - Southern Premier Division",
+        "tier": 3,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-southern-premier-division/cheltenham_town_women.webp"
@@ -1044,6 +1124,8 @@
         "sport": "Football",
         "name": "Exeter City",
         "league": "FA Women's National League - Southern Premier Division",
+        "tier": 3,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-southern-premier-division/exeter_city_women.webp"
@@ -1069,7 +1151,9 @@
         "id": 42,
         "sport": "Football",
         "name": "Gwalia United",
-        "league": "FA Women's National League - Southern Premier Division",
+        "league": "FA Women's National League - Division One South West",
+        "tier": 4,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-southern-premier-division/gwalia_united_women.webp"
@@ -1096,6 +1180,8 @@
         "sport": "Football",
         "name": "Hashtag United",
         "league": "FA Women's National League - Southern Premier Division",
+        "tier": 3,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-southern-premier-division/hashtag_united_women.webp"
@@ -1122,6 +1208,8 @@
         "sport": "Football",
         "name": "Lewes",
         "league": "FA Women's National League - Southern Premier Division",
+        "tier": 3,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-southern-premier-division/lewes_women.webp"
@@ -1148,6 +1236,8 @@
         "sport": "Football",
         "name": "Oxford United",
         "league": "FA Women's National League - Southern Premier Division",
+        "tier": 3,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-southern-premier-division/oxford_united_women.webp"
@@ -1174,6 +1264,8 @@
         "sport": "Football",
         "name": "Plymouth Argyle",
         "league": "FA Women's National League - Southern Premier Division",
+        "tier": 3,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-southern-premier-division/plymouth_argyle_women.webp"
@@ -1200,6 +1292,8 @@
         "sport": "Football",
         "name": "Real Bedford",
         "league": "FA Women's National League - Southern Premier Division",
+        "tier": 3,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-southern-premier-division/real_bedford_women.webp"
@@ -1226,6 +1320,8 @@
         "sport": "Football",
         "name": "Watford",
         "league": "Women's Super League 2",
+        "tier": 2,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-southern-premier-division/watford_women.webp"
@@ -1252,6 +1348,8 @@
         "sport": "Football",
         "name": "Blackburn Rovers",
         "league": "FA Women's National League - Division One North",
+        "tier": 4,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-north/blackburn_rovers_women.webp"
@@ -1277,7 +1375,9 @@
         "id": 50,
         "sport": "Football",
         "name": "Cheadle Town Stingers",
-        "league": "FA Women's National League - Division One North",
+        "league": null,
+        "tier": null,
+        "validated": "No",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-north/cheadle_town_stingers_women.webp"
@@ -1304,6 +1404,8 @@
         "sport": "Football",
         "name": "Chester Le Street Town",
         "league": "FA Women's National League - Division One North",
+        "tier": 4,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-north/chester_le_street_town_women.webp"
@@ -1330,6 +1432,8 @@
         "sport": "Football",
         "name": "Chorley",
         "league": "FA Women's National League - Division One North",
+        "tier": 4,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-north/chorley_women.webp"
@@ -1355,7 +1459,9 @@
         "id": 53,
         "sport": "Football",
         "name": "Doncaster Rovers Belles",
-        "league": "FA Women's National League - Division One North",
+        "league": null,
+        "tier": null,
+        "validated": "No",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-north/doncaster_rovers_belles_women.webp"
@@ -1382,6 +1488,8 @@
         "sport": "Football",
         "name": "Durham Cestria",
         "league": "FA Women's National League - Division One North",
+        "tier": 4,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-north/durham_cestria_women.webp"
@@ -1407,7 +1515,9 @@
         "id": 55,
         "sport": "Football",
         "name": "Huddersfield Town",
-        "league": "FA Women's National League - Division One North",
+        "league": "FA Women's National League - Northern Premier Division",
+        "tier": 3,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-north/huddersfield_town_women.webp"
@@ -1434,6 +1544,8 @@
         "sport": "Football",
         "name": "Leeds United",
         "league": "FA Women's National League - Division One North",
+        "tier": 4,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-north/leeds_united_women.webp"
@@ -1460,6 +1572,8 @@
         "sport": "Football",
         "name": "Norton and Stockton Ancients",
         "league": "FA Women's National League - Division One North",
+        "tier": 4,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-north/norton_and_stockton_ancients_women.webp"
@@ -1486,6 +1600,8 @@
         "sport": "Football",
         "name": "Stockport County",
         "league": "FA Women's National League - Division One North",
+        "tier": 4,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-north/stockport_county_women.webp"
@@ -1511,7 +1627,9 @@
         "id": 59,
         "sport": "Football",
         "name": "Wythenshawe",
-        "league": "FA Women's National League - Division One North",
+        "league": "FA Women's National League - Division One Midlands",
+        "tier": 4,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-north/wythenshawe_women.webp"
@@ -1538,6 +1656,8 @@
         "sport": "Football",
         "name": "York City",
         "league": "FA Women's National League - Division One North",
+        "tier": 4,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-north/york_city_women.webp"
@@ -1564,6 +1684,8 @@
         "sport": "Football",
         "name": "Barnsley",
         "league": "FA Women's National League - Division One Midlands",
+        "tier": 4,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-midlands/barnsley_women.webp"
@@ -1589,7 +1711,9 @@
         "id": 62,
         "sport": "Football",
         "name": "Boldmere St Michaels",
-        "league": "FA Women's National League - Division One Midlands",
+        "league": "FA Women's National League - Northern Premier Division",
+        "tier": 3,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-midlands/boldmere_st_michaels_women.webp"
@@ -1616,6 +1740,8 @@
         "sport": "Football",
         "name": "Kidderminster Harriers",
         "league": "FA Women's National League - Division One Midlands",
+        "tier": 4,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-midlands/kidderminster_harriers_women.webp"
@@ -1642,6 +1768,8 @@
         "sport": "Football",
         "name": "Leafield Athletic",
         "league": "FA Women's National League - Division One Midlands",
+        "tier": 4,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-midlands/leafield_athletic_women.webp"
@@ -1667,7 +1795,9 @@
         "id": 65,
         "sport": "Football",
         "name": "Lincoln United",
-        "league": "FA Women's National League - Division One Midlands",
+        "league": null,
+        "tier": null,
+        "validated": "No",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-midlands/lincoln_united_women.webp"
@@ -1694,6 +1824,8 @@
         "sport": "Football",
         "name": "Northampton Town",
         "league": "FA Women's National League - Division One Midlands",
+        "tier": 4,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-midlands/northampton_town_women.webp"
@@ -1720,6 +1852,8 @@
         "sport": "Football",
         "name": "Notts County",
         "league": "FA Women's National League - Division One Midlands",
+        "tier": 4,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-midlands/notts_county_women.webp"
@@ -1745,7 +1879,9 @@
         "id": 68,
         "sport": "Football",
         "name": "Peterborough United",
-        "league": "FA Women's National League - Division One Midlands",
+        "league": "FA Women's National League - Northern Premier Division",
+        "tier": 3,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-midlands/peterborough_united_women.webp"
@@ -1772,6 +1908,8 @@
         "sport": "Football",
         "name": "Sheffield",
         "league": "FA Women's National League - Division One Midlands",
+        "tier": 4,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-midlands/sheffield_women.webp"
@@ -1797,7 +1935,9 @@
         "id": 70,
         "sport": "Football",
         "name": "Stourbridge",
-        "league": "FA Women's National League - Division One Midlands",
+        "league": null,
+        "tier": null,
+        "validated": "No",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-midlands/stourbridge_women.webp"
@@ -1824,6 +1964,8 @@
         "sport": "Football",
         "name": "Sutton Coldfield Town",
         "league": "FA Women's National League - Division One Midlands",
+        "tier": 4,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-midlands/sutton_coldfield_town_women.webp"
@@ -1850,6 +1992,8 @@
         "sport": "Football",
         "name": "Worcester City",
         "league": "FA Women's National League - Division One Midlands",
+        "tier": 4,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-midlands/worcester_city_women.webp"
@@ -1876,6 +2020,8 @@
         "sport": "Football",
         "name": "Abingdon United",
         "league": "FA Women's National League - Division One South West",
+        "tier": 4,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-south-west/abingdon_united_women.webp"
@@ -1902,6 +2048,8 @@
         "sport": "Football",
         "name": "Ascot United",
         "league": "FA Women's National League - Division One South West",
+        "tier": 4,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-south-west/ascot_united_women.webp"
@@ -1928,6 +2076,8 @@
         "sport": "Football",
         "name": "Bournemouth Sports",
         "league": "FA Women's National League - Division One South West",
+        "tier": 4,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-south-west/bournemouth_sports_women.webp"
@@ -1954,6 +2104,8 @@
         "sport": "Football",
         "name": "Bridgwater United",
         "league": "FA Women's National League - Division One South West",
+        "tier": 4,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-south-west/bridgwater_united_women.webp"
@@ -1980,6 +2132,8 @@
         "sport": "Football",
         "name": "Bristol Rovers",
         "league": "FA Women's National League - Division One South West",
+        "tier": 4,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-south-west/bristol_rovers_women.webp"
@@ -2006,6 +2160,8 @@
         "sport": "Football",
         "name": "Keynsham Town",
         "league": "FA Women's National League - Division One South West",
+        "tier": 4,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-south-west/keynsham_town_women.webp"
@@ -2032,6 +2188,8 @@
         "sport": "Football",
         "name": "Maidenhead United",
         "league": "FA Women's National League - Division One South West",
+        "tier": 4,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-south-west/maidenhead_united_women.webp"
@@ -2058,6 +2216,8 @@
         "sport": "Football",
         "name": "Marine Academy Plymouth",
         "league": "FA Women's National League - Division One South West",
+        "tier": 4,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-south-west/marine_academy_plymouth_women.webp"
@@ -2084,6 +2244,8 @@
         "sport": "Football",
         "name": "Moneyfields",
         "league": "FA Women's National League - Division One South West",
+        "tier": 4,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-south-west/moneyfields_women.webp"
@@ -2109,7 +2271,9 @@
         "id": 82,
         "sport": "Football",
         "name": "Portishead Town",
-        "league": "FA Women's National League - Division One South West",
+        "league": null,
+        "tier": null,
+        "validated": "No",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-south-west/portishead_town_women.webp"
@@ -2135,7 +2299,9 @@
         "id": 83,
         "sport": "Football",
         "name": "Swindon Town",
-        "league": "FA Women's National League - Division One South West",
+        "league": "FA Women's National League - Southern Premier Division",
+        "tier": 3,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-south-west/swindon_town_women.webp"
@@ -2161,7 +2327,9 @@
         "id": 84,
         "sport": "Football",
         "name": "Worthing",
-        "league": "FA Women's National League - Division One South West",
+        "league": null,
+        "tier": null,
+        "validated": "No",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-south-west/worthing_women.webp"
@@ -2188,6 +2356,8 @@
         "sport": "Football",
         "name": "Actonians",
         "league": "FA Women's National League - Division One South East",
+        "tier": 4,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-south-east/actonians_women.webp"
@@ -2213,7 +2383,9 @@
         "id": 86,
         "sport": "Football",
         "name": "AFC Sudbury",
-        "league": "FA Women's National League - Division One South East",
+        "league": null,
+        "tier": null,
+        "validated": "No",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-south-east/afc_sudbury_women.webp"
@@ -2240,6 +2412,8 @@
         "sport": "Football",
         "name": "Cambridge United",
         "league": "FA Women's National League - Division One South East",
+        "tier": 4,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-south-east/cambridge_united_women.webp"
@@ -2266,6 +2440,8 @@
         "sport": "Football",
         "name": "Chatham Town",
         "league": "FA Women's National League - Division One South East",
+        "tier": 4,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-south-east/chatham_town_women.webp"
@@ -2291,7 +2467,9 @@
         "id": 89,
         "sport": "Football",
         "name": "Chesham United",
-        "league": "FA Women's National League - Division One South East",
+        "league": null,
+        "tier": null,
+        "validated": "No",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-south-east/chesham_united_women.webp"
@@ -2318,6 +2496,8 @@
         "sport": "Football",
         "name": "Dulwich Hamlet",
         "league": "FA Women's National League - Division One South East",
+        "tier": 4,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-south-east/dulwich_hamlet_women.webp"
@@ -2343,7 +2523,9 @@
         "id": 91,
         "sport": "Football",
         "name": "Fulham",
-        "league": "FA Women's National League - Division One South East",
+        "league": "FA Women's National League - Southern Premier Division",
+        "tier": 3,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-south-east/fulham_women.webp"
@@ -2370,6 +2552,8 @@
         "sport": "Football",
         "name": "London Bees",
         "league": "FA Women's National League - Division One South East",
+        "tier": 4,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-south-east/london_bees_women.webp"
@@ -2396,6 +2580,8 @@
         "sport": "Football",
         "name": "Luton Town",
         "league": "FA Women's National League - Division One South East",
+        "tier": 4,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-south-east/luton_town_women.webp"
@@ -2422,6 +2608,8 @@
         "sport": "Football",
         "name": "MK Dons",
         "league": "FA Women's National League - Division One South East",
+        "tier": 4,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-south-east/mk_dons_women.webp"
@@ -2447,7 +2635,9 @@
         "id": 95,
         "sport": "Football",
         "name": "Norwich City",
-        "league": "FA Women's National League - Division One South East",
+        "league": "FA Women's National League - Northern Premier Division",
+        "tier": 3,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-south-east/norwich_city_women.webp"
@@ -2474,6 +2664,8 @@
         "sport": "Football",
         "name": "Queens Park Rangers",
         "league": "FA Women's National League - Division One South East",
+        "tier": 4,
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/football/fa-womens-national-league-division-one-south-east/queens_park_rangers_women.webp"
@@ -2493,6 +2685,286 @@
             "beginner_friendly": "Unknown",
             "youth_teams": "Unknown",
             "join_method": "Unknown"
+        }
+    },
+    {
+        "id": 98,
+        "sport": "Football",
+        "name": "AFC Fylde",
+        "league": "FA Women's National League - Division One North",
+        "tier": 4,
+        "validated": "Yes",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 99,
+        "sport": "Football",
+        "name": "Bradford City",
+        "league": "FA Women's National League - Division One North",
+        "tier": 4,
+        "validated": "Yes",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 100,
+        "sport": "Football",
+        "name": "Thornaby",
+        "league": "FA Women's National League - Division One North",
+        "tier": 4,
+        "validated": "Yes",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 101,
+        "sport": "Football",
+        "name": "Chesterfield",
+        "league": "FA Women's National League - Division One Midlands",
+        "tier": 4,
+        "validated": "Yes",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 102,
+        "sport": "Football",
+        "name": "Lye Town",
+        "league": "FA Women's National League - Division One Midlands",
+        "tier": 4,
+        "validated": "Yes",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 103,
+        "sport": "Football",
+        "name": "Dartford",
+        "league": "FA Women's National League - Division One South East",
+        "tier": 4,
+        "validated": "Yes",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 104,
+        "sport": "Football",
+        "name": "Saltdean United",
+        "league": "FA Women's National League - Division One South East",
+        "tier": 4,
+        "validated": "Yes",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 105,
+        "sport": "Football",
+        "name": "Stevenage",
+        "league": "FA Women's National League - Division One South East",
+        "tier": 4,
+        "validated": "Yes",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 106,
+        "sport": "Football",
+        "name": "Torquay United",
+        "league": "FA Women's National League - Division One South West",
+        "tier": 4,
+        "validated": "Yes",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 107,
+        "sport": "Football",
+        "name": "Wycombe Wanderers",
+        "league": "FA Women's National League - Division One South West",
+        "tier": 4,
+        "validated": "Yes",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
         }
     }
 ]
