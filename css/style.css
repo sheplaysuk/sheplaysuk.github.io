@@ -443,3 +443,15 @@ main {
     .club-logo { width: 44px; height: 44px; }
     #mapContainer { height: 300px; }
 }
+
+/* Stage 2.4: postcode and radius search */
+#postcodeForm { display:flex; flex-wrap:wrap; align-items:end; gap:12px; border-top:1px solid #ddd; margin-top:20px; padding-top:20px; }
+.postcode-field { flex:1 1 150px; min-width:0; }
+.postcode-field label { display:block; font-weight:600; }
+.postcode-field input, .postcode-field select { width:100%; min-width:0; padding:12px; border:1px solid #ddd; border-radius:10px; font:inherit; min-height:44px; background:white; }
+#postcodeForm button { margin:0; min-height:44px; }
+#postcodeSearch { background:var(--primary); color:white; }
+#postcodeSearch:disabled { opacity:.6; cursor:wait; }
+.postcode-note, #postcodeStatus { margin-top:8px; font-size:.9rem; }
+.club-distance { color:var(--primary); font-weight:600; }
+@media (max-width:900px) { #postcodeForm { flex-direction:column; align-items:stretch; } .postcode-field { flex:auto; } .postcode-field input,.postcode-field select,#postcodeForm button { font-size:16px; } }

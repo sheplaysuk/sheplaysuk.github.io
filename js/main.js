@@ -70,6 +70,75 @@ document.addEventListener('DOMContentLoaded', () => {
     const lat = Number(a), lng = Number(b);
     return Number.isFinite(lat) && Number.isFinite(lng) && Math.abs(lat) <= 90 && Math.abs(lng) <= 180 ? [lat,lng] : null;
   }
+  // ===== POSTCODE SEARCH =====
+  const postcodeForm = document.getElementById('postcodeForm');
+  const postcodeInput = document.getElementById('postcode');
+  const radiusInput = document.getElementById('radius');
+  const postcodeStatus = document.getElementById('postcodeStatus');
+  const postcodeSearch = document.getElementById('postcodeSearch');
+  const clearLocation = document.getElementById('clearLocation');
+  const distanceOption = sortSelect.querySelector('option[value="distance"]');
+  let locationSearch = null;
+  let lookupVersion = 0;
+  let previousSort = 'league';
+  function distanceMiles(a, b) {
+    const rad = x => x * Math.PI / 180;
+    const h = Math.sin(rad(b[0]-a[0])/2)**2 + Math.cos(rad(a[0])) * Math.cos(rad(b[0])) * Math.sin(rad(b[1]-a[1])/2)**2;
+    return 3958.7613 * 2 * Math.asin(Math.sqrt(Math.min(1, Math.max(0, h))));
+  }
+  function clubDistance(club) {
+    const coords = coordinates(club);
+    return locationSearch && coords ? distanceMiles(locationSearch.coords, coords) : Infinity;
+  }
+  function describeLocation() {
+    postcodeStatus.textContent = `Searching within ${radiusInput.value} miles of ${locationSearch.postcode}.`;
+  }
+  postcodeForm.addEventListener('submit', async event => {
+    event.preventDefault();
+    const code = postcodeInput.value.toUpperCase().replace(/\s+/g, '');
+    const outward = /^(?:GIR|[A-Z]{1,2}[0-9][0-9A-Z]?)$/.test(code);
+    const full = /^(?:GIR0AA|[A-Z]{1,2}[0-9][0-9A-Z]?[0-9][A-Z]{2})$/.test(code);
+    if (!outward && !full) { postcodeStatus.textContent = 'Enter a valid UK postcode or outward code (e.g. CW5).'; return; }
+    const version = ++lookupVersion;
+    postcodeSearch.disabled = true;
+    clearLocation.hidden = false;
+    postcodeStatus.textContent = 'Looking up postcode…';
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 10000);
+    try {
+      const response = await fetch(`https://api.postcodes.io/${outward ? 'outcodes' : 'postcodes'}/${encodeURIComponent(code)}`, {signal: controller.signal, credentials: 'omit', referrerPolicy: 'no-referrer'});
+      if (response.status === 404) throw new Error('Postcode not found. Check it and try again.');
+      if (!response.ok) throw new Error('Postcode lookup unavailable. Please try again.');
+      const {result} = await response.json();
+      if (!result || !Number.isFinite(result.latitude) || !Number.isFinite(result.longitude) || Math.abs(result.latitude)>90 || Math.abs(result.longitude)>180) throw new Error('Postcode location unavailable.');
+      if (version !== lookupVersion) return;
+      if (!locationSearch) previousSort = sortSelect.value;
+      locationSearch = {coords: [result.latitude, result.longitude], postcode: result.postcode || result.outcode || code};
+      distanceOption.disabled = false;
+      sortSelect.value = 'distance';
+      describeLocation();
+      applyFilterAndRender();
+    } catch (err) {
+      if (version !== lookupVersion) return;
+      postcodeStatus.textContent = (err.name === 'AbortError' || err instanceof TypeError ? 'Postcode lookup unavailable. Please try again.' : err.message) + (locationSearch ? ` Still showing results near ${locationSearch.postcode}.` : '');
+    } finally {
+      clearTimeout(timeout);
+      if (version === lookupVersion) { postcodeSearch.disabled = false; clearLocation.hidden = !locationSearch; }
+    }
+  });
+  radiusInput.addEventListener('change', () => { if (locationSearch) { describeLocation(); applyFilterAndRender(); } });
+  clearLocation.addEventListener('click', () => {
+    ++lookupVersion;
+    locationSearch = null;
+    postcodeInput.value = '';
+    postcodeStatus.textContent = '';
+    postcodeSearch.disabled = false;
+    clearLocation.hidden = true;
+    if (sortSelect.value === 'distance') sortSelect.value = previousSort;
+    distanceOption.disabled = true;
+    applyFilterAndRender();
+    postcodeInput.focus();
+  });
   let lastClubsFiltered = [];
   let currentPage = 1;
   const pageSize = 20;
@@ -140,6 +209,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (bounds.length > 0) {
       map.fitBounds(bounds, { padding: [40, 40] });
+    } else if (locationSearch) {
+      map.setView(locationSearch.coords, 9);
     } else {
       map.setView([54.5, -3], 6);
     }
@@ -237,6 +308,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function sortClubs(clubs, method) {
     switch (method) {
+      case "distance":
+        return [...clubs].sort((a,b) => clubDistance(a)-clubDistance(b) || a.name.localeCompare(b.name));
       case "alpha":
         return [...clubs].sort((a, b) => a.name.localeCompare(b.name));
 
@@ -281,6 +354,7 @@ document.addEventListener('DOMContentLoaded', () => {
         (club.attributes?.youth_teams || '').toLowerCase() === youth.toLowerCase();
 
       return (
+        (!locationSearch || clubDistance(club) <= Number(radiusInput.value)) &&
         matchesSearch &&
         matchesLeague &&
         matchesLocation &&
@@ -322,6 +396,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (img) row.append(img);
       const details = element('div', null, 'club-card-details');
       details.append(element('strong', club.name), element('br'), element('em', club.league || 'Not available'), element('br'), element('span', club.location.county), element('br'));
+      if (locationSearch) details.append(element("div", `${clubDistance(club).toFixed(1)} miles away`, "club-distance"));
       const badges = element('div', null, 'club-badges');
       const badge = element('span', club.age_group || 'Not available', 'age-badge');
       badge.dataset.ageGroup = club.age_group;
@@ -411,6 +486,7 @@ document.addEventListener('DOMContentLoaded', () => {
       } else p.append('Not available');
       panelBody.append(p);
     }
+    if (locationSearch && Number.isFinite(clubDistance(club))) field("Approximate distance", `${clubDistance(club).toFixed(1)} miles`);
     field('League', club.league);
     field('Location', club.location?.county);
     field('Stadium', club.location?.stadium);

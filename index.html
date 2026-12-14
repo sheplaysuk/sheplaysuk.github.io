@@ -58,6 +58,16 @@
             Search
         </button>
     </form>
+    <form id="postcodeForm" role="search" aria-label="Find clubs by postcode">
+        <div class="postcode-field"><label for="postcode">Your postcode</label>
+        <input id="postcode" type="text" maxlength="12" autocomplete="postal-code" placeholder="e.g. CW5 or SW1A 1AA" required></div>
+        <div class="postcode-field"><label for="radius">Search radius</label>
+        <select id="radius"><option value="5">5 miles</option><option value="10">10 miles</option><option value="15">15 miles</option><option value="25" selected>25 miles</option><option value="50">50 miles</option><option value="100">100 miles</option></select></div>
+        <button id="postcodeSearch" type="submit">Find clubs near me</button>
+        <button id="clearLocation" type="button" hidden>Clear location search</button>
+    </form>
+    <p class="postcode-note">Distances are approximate, straight-line distances. Your postcode is sent to Postcodes.io to look up its location.</p>
+    <p id="postcodeStatus" role="status"></p>
 </section>
 <p class="announcement">02/06/2026: All WSL, WSL2 and 3 teams from the FA National League - Northern Premier Division are currently available on the interactive map.</p>
 <div id="mapContainer"></div><br/>
@@ -69,7 +79,8 @@
         <div id="filterControls">
         <label for="sortBy" class="mobile-sort-label">Sort by</label>
         <select id="sortBy">
-            <option value="league">League Order</option>
+            <option value="distance" disabled>Nearest first</option>
+            <option value="league" selected>League Order</option>
             <option value="alpha">Alphabetical (A–Z)</option>
             <option value="location">Location</option>
         </select>
