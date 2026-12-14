@@ -234,6 +234,9 @@ document.addEventListener('DOMContentLoaded', () => {
           location: {...c.location, county: text(c.location?.county), stadium: text(c.location?.stadium)},
           attributes: {...c.attributes, beginner_friendly: text(c.attributes?.beginner_friendly || c.beginner_friendly), youth_teams: text(c.attributes?.youth_teams || c.youth_teams), join_method: text(c.attributes?.join_method || c.join_method)}};
       });
+      // Exclude unvalidated clubs before building filters, lists or map markers.
+      // Missing, blank and No values are hidden by default.
+      allClubs = allClubs.filter(club => text(club.validated).toLowerCase() === 'yes');
       populateFilters(allClubs);
       try { initMap(); } catch (err) { console.error('Map unavailable', err); }
       ready = true;

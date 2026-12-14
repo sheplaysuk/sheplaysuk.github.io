@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parent.parent
 OUTPUT_FILE = ROOT / "data/football/clubs.json"
 
 REQUIRED_COLUMNS = {
-    "id", "sport", "name", "league", "age_group",
+    "id", "sport", "name", "league", "age_group", "tier", "validated",
     "logo", "county", "stadium", "postcode",
     "latitude", "longitude", "website", "social_link",
     "beginner_friendly", "youth_teams", "join_method"
@@ -98,11 +98,22 @@ def fetch_clubs():
         if longitude is not None and not -180 <= longitude <= 180:
             raise ValueError(f"Invalid longitude: {club_id}")
 
+        # Tier is a positive whole number, or null when unknown.
+        tier = number(row["tier"])
+        if tier is not None and (not tier.is_integer() or tier < 1):
+            raise ValueError(f"Invalid tier: {club_id}")
+
+        # Only an explicit Yes approves a club for display.
+        # Keep every record in JSON to preserve the deletion safeguard.
+        validated = "Yes" if (clean(row["validated"]) or "").lower() == "yes" else "No"
+
         club = {
             "id": club_id,
             "sport": clean(row["sport"]),
             "name": clean(row["name"]),
             "league": clean(row["league"]),
+            "tier": int(tier) if tier is not None else None,
+            "validated": validated,
             "age_group": clean(row["age_group"]),
 
             "branding": {
