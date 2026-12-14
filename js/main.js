@@ -17,6 +17,42 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ===== DATA & STATE =====
   let allClubs = [];
+  let ready = false;
+  const status = document.getElementById("clubStatus");
+  const retry = document.getElementById("retryClubs");
+  const text = value => typeof value === "string" ? value.trim() : "";
+  function element(tag, value, className) {
+    const node = document.createElement(tag);
+    if (value != null) node.textContent = value;
+    if (className) node.className = className;
+    return node;
+  }
+  function safeUrl(value, local = false) {
+    try {
+      if (!text(value)) return null;
+      const url = local ? new URL(value, document.baseURI) : new URL(value);
+      if (!["https:", "http:"].includes(url.protocol) || url.username || url.password) return null;
+      if (local && url.origin !== window.location.origin && url.protocol !== "https:") return null;
+      return url.href;
+    } catch { return null; }
+  }
+  function logo(club, className) {
+    const src = safeUrl(club.branding?.logo || club.logo, true);
+    if (!src) return null;
+    const img = element("img", null, className);
+    img.alt = `${club.name} logo`;
+    img.loading = "lazy";
+    img.referrerPolicy = "no-referrer";
+    img.addEventListener("error", () => img.remove(), {once: true});
+    img.src = src;
+    return img;
+  }
+  function coordinates(club) {
+    const a = club.location?.latitude, b = club.location?.longitude;
+    if ([a,b].some(v => v == null || (typeof v !== "number" && typeof v !== "string") || String(v).trim() === "")) return null;
+    const lat = Number(a), lng = Number(b);
+    return Number.isFinite(lat) && Number.isFinite(lng) && Math.abs(lat) <= 90 && Math.abs(lng) <= 180 ? [lat,lng] : null;
+  }
   let lastClubsFiltered = [];
   let currentPage = 1;
   const pageSize = 20;
@@ -68,14 +104,9 @@ document.addEventListener('DOMContentLoaded', () => {
     const bounds = [];
 
     clubs.forEach(club => {
-      const rawLat = club.location?.latitude;
-      const rawLng = club.location?.longitude;
-
-      if (rawLat === null || rawLat === "" || rawLng === null || rawLng === "") return;
-
-      const lat = Number(rawLat);
-      const lng = Number(rawLng);
-      if (isNaN(lat) || isNaN(lng)) return;
+      const coords = coordinates(club);
+      if (!coords) return;
+      const [lat, lng] = coords;
 
       const marker = L.marker([lat, lng]).addTo(markerLayer);
       marker.clubId = club.id;
@@ -98,18 +129,37 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // ===== FETCH DATA =====
-  fetch('data/football/clubs.json')
-    .then(res => res.json())
-    .then(data => {
-      allClubs = data || [];
-      lastClubsFiltered = [...allClubs];
-
+  async function loadClubs() {
+    ready = false;
+    status.textContent = 'Loading clubs…';
+    retry.hidden = true;
+    try {
+      const res = await fetch('data/football/clubs.json', {cache: 'no-cache'});
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const data = await res.json();
+      if (!Array.isArray(data) || !data.length) throw new Error('Invalid or empty database');
+      const ids = new Set();
+      allClubs = data.map(c => {
+        if (!c || !Number.isSafeInteger(c.id) || c.id < 1 || ids.has(c.id) || !text(c.name)) throw new Error('Invalid club record');
+        ids.add(c.id);
+        return {...c, name: text(c.name), league: text(c.league), age_group: text(c.age_group),
+          location: {...c.location, county: text(c.location?.county), stadium: text(c.location?.stadium)},
+          attributes: {...c.attributes, beginner_friendly: text(c.attributes?.beginner_friendly || c.beginner_friendly), youth_teams: text(c.attributes?.youth_teams || c.youth_teams), join_method: text(c.attributes?.join_method || c.join_method)}};
+      });
       populateFilters(allClubs);
-
-      initMap();
-      applyFilterAndRender(); // initial render
-    })
-    .catch(err => console.error('Error loading clubs.json', err));
+      try { initMap(); } catch (err) { console.error('Map unavailable', err); }
+      ready = true;
+      applyFilterAndRender();
+    } catch (err) {
+      ready = false;
+      console.error('Error loading clubs.json', err);
+      clubList.replaceChildren();
+      document.getElementById('pagination')?.replaceChildren();
+      status.textContent = 'Unable to load clubs. Please try again.';
+      retry.hidden = false;
+    }
+  }
+  retry.addEventListener('click', loadClubs);
 
   // ===== FILTER POPULATION =====
   function populateFilters(clubs) {
@@ -128,7 +178,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function fillSelect(selectEl, items, defaultLabel) {
     if (!selectEl) return;
-    selectEl.innerHTML = `<option value="">${defaultLabel}</option>`;
+    const first = element("option", defaultLabel);
+    first.value = "";
+    selectEl.replaceChildren(first);
     items.forEach(item => {
       const opt = document.createElement('option');
       opt.value = item;
@@ -151,8 +203,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function sortByLeagueThenAlphabetical(clubs) {
     return [...clubs].sort((a, b) => {
-      const leagueA = leagueOrder.indexOf(a.league);
-      const leagueB = leagueOrder.indexOf(b.league);
+      const leagueA = leagueOrder.includes(a.league) ? leagueOrder.indexOf(a.league) : leagueOrder.length;
+      const leagueB = leagueOrder.includes(b.league) ? leagueOrder.indexOf(b.league) : leagueOrder.length;
 
       // League order first
       if (leagueA !== leagueB) {
@@ -184,6 +236,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
   function applyFilterAndRender() {
+    if (!ready) return;
     const league = leagueFilter?.value || '';
     const location = locationFilter?.value || '';
     const ageGroup = ageGroupFilter?.value || '';
@@ -226,7 +279,8 @@ document.addEventListener('DOMContentLoaded', () => {
     currentPage = 1;
 
     renderClubs(sorted);
-    updateMapMarkers(sorted);
+    status.textContent = `${sorted.length} club${sorted.length === 1 ? "" : "s"} found.`;
+    try { updateMapMarkers(sorted); } catch (err) { console.error("Map update failed", err); }
   }
 
 
@@ -239,44 +293,28 @@ document.addEventListener('DOMContentLoaded', () => {
     const end = start + pageSize;
     const clubsToShow = clubs.slice(start, end);
 
-    let html = '';
-
-    if (clubsToShow.length === 0) {
-      html = `<li class="empty">No clubs found.</li>`;
-    } else {
-      clubsToShow.forEach(club => {
-        html += `
-<li 
-  data-id="${club.id}"
-  data-name="${club.name || ''}"
-  data-location="${club.location?.county || ''}"
-  data-league="${club.league || ''}"
-  data-age-group="${club.age_group || ''}"
-  data-logo="${club.branding?.logo || club.logo || ''}"
-  data-stadium="${club.location?.stadium || club.stadium || ''}"
-  data-website="${club.contact?.website || club.website || ''}"
-  data-social-link="${club.contact?.social_link || club.social_link || ''}"
-  data-beginner-friendly="${club.attributes?.beginner_friendly || club.beginner_friendly || ''}"
-  data-youth="${club.attributes?.youth_teams || club.youth_teams || ''}"
-  data-join-method="${club.attributes?.join_method || club.join_method || ''}"
->
-  <div style="display:flex; align-items:center; gap:16px;">
-    ${club.branding?.logo ? `<img src="${club.branding.logo}" loading="lazy" alt="${club.name} logo" class="club-logo">` : ''}
-    <div style="flex:1;">
-      <strong>${club.name}</strong><br/>
-      <em>${club.league}</em><br/>
-      <span>${club.location?.county || ''}</span><br/>
-      <div class="club-badges">
-        <span class="age-badge" data-age-group="${club.age_group}">${club.age_group}</span>
-      </div>
-    </div>
-  </div>
-</li>
-`;
-      });
+    const fragment = document.createDocumentFragment();
+    if (!clubsToShow.length) {
+      fragment.append(element('li', 'No clubs found. Try changing your search or filters.', 'empty'));
     }
-
-    clubList.innerHTML = html;
+    for (const club of clubsToShow) {
+      const li = element('li');
+      li.dataset.id = club.id;
+      const row = element('div', null, 'club-card-row');
+      const img = logo(club, 'club-logo');
+      if (img) row.append(img);
+      const details = element('div', null, 'club-card-details');
+      details.append(element('strong', club.name), element('br'), element('em', club.league || 'Not available'), element('br'), element('span', club.location.county), element('br'));
+      const badges = element('div', null, 'club-badges');
+      const badge = element('span', club.age_group || 'Not available', 'age-badge');
+      badge.dataset.ageGroup = club.age_group;
+      badges.append(badge);
+      details.append(badges);
+      row.append(details);
+      li.append(row);
+      fragment.append(li);
+    }
+    clubList.replaceChildren(fragment);
     renderPagination(totalPages);
   }
 
@@ -293,7 +331,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     }
 
-    pagination.innerHTML = '';
+    pagination.replaceChildren();
     if (totalPages <= 1) return;
 
     if (currentPage > 1) {
@@ -332,55 +370,39 @@ document.addEventListener('DOMContentLoaded', () => {
   function openClubPanel(club) {
     if (!club || !panel || !panelBody) return;
 
-    const {
-      name,
-      league,
-      age_group,
-      branding,
-      contact,
-      attributes,
-      location
-    } = club;
-
-    panelBody.innerHTML = `
-      <h2>${name}</h2>
-
-      ${branding?.logo ? `<img src="${branding.logo}" alt="${name} logo" class="panel-logo">` : ''}
-
-      <p><strong>League:</strong> ${league}</p>
-      <p><strong>Location:</strong> ${location?.county || 'Not available'}</p>
-      <p><strong>Stadium:</strong> ${location?.stadium || 'Not available'}</p>
-
-      <p><strong>Website:</strong>
-        ${contact?.website ? `<a href="${contact.website}" target="_blank">${name}</a>` : 'Not available'}
-      </p>
-
-      <p><strong>Instagram:</strong>
-        ${contact?.social_link ? `<a href="${contact.social_link}" target="_blank">Visit</a>` : 'Not available'}
-      </p>
-
-      <p><strong>Age Group:</strong> 
-        <span class="age-badge" data-age-group="${age_group}">${age_group}</span>
-      </p>
-
-      <p><strong>Beginner Friendly?</strong> 
-        <span class="beginner-badge" data-beginner-friendly="${attributes?.beginner_friendly}">
-          ${attributes?.beginner_friendly || 'Not available'}
-        </span>
-      </p>
-
-      <p><strong>Youth Teams?</strong> 
-        <span class="youth-badge" data-youth="${attributes?.youth_teams}">
-          ${attributes?.youth_teams || 'Not available'}
-        </span>
-      </p>
-
-      <p><strong>Join Method:</strong> 
-        <span class="join-method" data-join-method="${attributes?.join_method}">
-          ${attributes?.join_method || 'Not available'}
-        </span>
-      </p>
-    `;
+    panelBody.replaceChildren(element('h2', club.name));
+    const img = logo(club, 'panel-logo');
+    if (img) panelBody.append(img);
+    function field(label, value, className, key) {
+      const p = element('p');
+      p.append(element('strong', label + ': '));
+      const span = element('span', text(value) || 'Not available', className);
+      if (key) span.dataset[key] = text(value);
+      p.append(span);
+      panelBody.append(p);
+    }
+    function link(label, value, caption) {
+      const p = element('p');
+      p.append(element('strong', label + ': '));
+      const href = safeUrl(value);
+      if (href) {
+        const a = element('a', caption);
+        a.href = href;
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+        p.append(a);
+      } else p.append('Not available');
+      panelBody.append(p);
+    }
+    field('League', club.league);
+    field('Location', club.location?.county);
+    field('Stadium', club.location?.stadium);
+    link('Website', club.contact?.website, club.name);
+    link('Instagram', club.contact?.social_link, 'Visit');
+    field('Age Group', club.age_group, 'age-badge', 'ageGroup');
+    field('Beginner Friendly?', club.attributes?.beginner_friendly, 'beginner-badge', 'beginnerFriendly');
+    field('Youth Teams?', club.attributes?.youth_teams, 'youth-badge', 'youth');
+    field('Join Method', club.attributes?.join_method, 'join-method', 'joinMethod');
 
     panel.classList.add('open');
   }
@@ -397,13 +419,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
       openClubPanel(club);
 
-      if (map && club.location?.latitude && club.location?.longitude) {
-        const lat = Number(club.location.latitude);
-        const lng = Number(club.location.longitude);
-        if (!isNaN(lat) && !isNaN(lng)) {
-          map.setView([lat, lng], 13);
-        }
-      }
+      const coords = coordinates(club);
+      if (map && coords) map.setView(coords, 13);
     });
   }
 
@@ -438,4 +455,5 @@ document.addEventListener('DOMContentLoaded', () => {
   if (ageGroupFilter) ageGroupFilter.addEventListener('change', applyFilterAndRender);
   if (beginnerFriendlyFilter) beginnerFriendlyFilter.addEventListener('change', applyFilterAndRender);
   if (youthFilter) youthFilter.addEventListener('change', applyFilterAndRender);
+  loadClubs();
 });

@@ -387,3 +387,10 @@ main {
         right: -100%;
     }
 }
+/* Directory status and safe card layout */
+#clubStatus { margin-bottom: 12px; }
+#retryClubs { margin-bottom: 15px; }
+.club-card-row { display: flex; align-items: center; gap: 16px; }
+.club-card-details { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.club-list li.empty { cursor: default; }
+.club-list li.empty:hover { transform: none; }
