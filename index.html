@@ -60,11 +60,14 @@
     </form>
 </section>
 <p class="announcement">02/06/2026: All WSL, WSL2 and 3 teams from the FA National League - Northern Premier Division are currently available on the interactive map.</p>
-<div id="mapContainer" style="height: 400px;"></div><br/>
+<div id="mapContainer"></div><br/>
 <!-- This section of code covers the main part of the site, the Sidebar and Club Lists -->
 <div class="content-container">
     <aside class="sidebar" aria-label="Filters">
-        <h2>Filters</h2>
+        <h2 class="desktop-filter-title">Filters</h2>
+        <button id="mobileFilterToggle" type="button" aria-expanded="false" aria-controls="filterControls" hidden>Filters &amp; sorting <span aria-hidden="true">▾</span></button>
+        <div id="filterControls">
+        <label for="sortBy" class="mobile-sort-label">Sort by</label>
         <select id="sortBy">
             <option value="league">League Order</option>
             <option value="alpha">Alphabetical (A–Z)</option>
@@ -94,6 +97,7 @@
             Apply Filters
         </button>
         
+        </div>
     </aside>
     <main>
 
@@ -120,7 +124,7 @@
     <!--</div>-->
     <!-- This section of the code covers the side panel that comes into view when a user selects the club they're interested in finding out more about. -->
     <aside id="clubPanel" class="club-panel">
-        <button id="panelClose">
+        <button id="panelClose" type="button" aria-label="Close club details">
             X
         </button>
         <div id="panelBody">

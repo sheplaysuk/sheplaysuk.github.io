@@ -15,6 +15,23 @@ document.addEventListener('DOMContentLoaded', () => {
   const panelBody = document.getElementById('panelBody');
   const panelClose = document.getElementById('panelClose');
 
+  // ===== RESPONSIVE FILTERS =====
+  const mobileFilters = window.matchMedia('(max-width: 900px)');
+  const filterToggle = document.getElementById('mobileFilterToggle');
+  const filterControls = document.getElementById('filterControls');
+  let filtersExpanded = false;
+  function syncFilterLayout() {
+    filterToggle.hidden = !mobileFilters.matches;
+    filterControls.hidden = mobileFilters.matches && !filtersExpanded;
+    filterToggle.setAttribute('aria-expanded', String(!filterControls.hidden));
+  }
+  filterToggle.addEventListener('click', () => {
+    filtersExpanded = !filtersExpanded;
+    syncFilterLayout();
+  });
+  mobileFilters.addEventListener('change', syncFilterLayout);
+  syncFilterLayout();
+
   // ===== DATA & STATE =====
   let allClubs = [];
   let ready = false;
@@ -434,6 +451,11 @@ document.addEventListener('DOMContentLoaded', () => {
     filterBtn.addEventListener('click', e => {
       e.preventDefault();
       applyFilterAndRender();
+      if (mobileFilters.matches) {
+        filtersExpanded = false;
+        syncFilterLayout();
+        filterToggle.focus();
+      }
     });
   }
 
