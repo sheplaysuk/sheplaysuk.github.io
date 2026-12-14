@@ -2696,7 +2696,7 @@
         "validated": "Yes",
         "age_group": "Senior",
         "branding": {
-            "logo": null
+            "logo": "images/football/fa-womens-national-league-division-one-north/fylde_ladies.webp"
         },
         "location": {
             "county": null,
@@ -2724,7 +2724,7 @@
         "validated": "Yes",
         "age_group": "Senior",
         "branding": {
-            "logo": null
+            "logo": "images/football/fa-womens-national-league-division-one-north/bradford_city.webp"
         },
         "location": {
             "county": null,
@@ -2752,7 +2752,7 @@
         "validated": "Yes",
         "age_group": "Senior",
         "branding": {
-            "logo": null
+            "logo": "images/football/fa-womens-national-league-division-one-north/thornaby.webp"
         },
         "location": {
             "county": null,
@@ -2780,7 +2780,7 @@
         "validated": "Yes",
         "age_group": "Senior",
         "branding": {
-            "logo": null
+            "logo": "images/football/fa-womens-national-league-division-one-midlands/chesterfield.webp"
         },
         "location": {
             "county": null,
@@ -2808,7 +2808,7 @@
         "validated": "Yes",
         "age_group": "Senior",
         "branding": {
-            "logo": null
+            "logo": "images/football/fa-womens-national-league-division-one-midlands/lye_town.webp"
         },
         "location": {
             "county": null,
@@ -2836,7 +2836,7 @@
         "validated": "Yes",
         "age_group": "Senior",
         "branding": {
-            "logo": null
+            "logo": "images/football/fa-womens-national-league-division-one-south-east/dartford.webp"
         },
         "location": {
             "county": null,
@@ -2864,7 +2864,7 @@
         "validated": "Yes",
         "age_group": "Senior",
         "branding": {
-            "logo": null
+            "logo": "images/football/fa-womens-national-league-division-one-south-east/saltdean_united.webp"
         },
         "location": {
             "county": null,
@@ -2892,7 +2892,7 @@
         "validated": "Yes",
         "age_group": "Senior",
         "branding": {
-            "logo": null
+            "logo": "images/football/fa-womens-national-league-division-one-south-east/stevenage.webp"
         },
         "location": {
             "county": null,
@@ -2920,7 +2920,7 @@
         "validated": "Yes",
         "age_group": "Senior",
         "branding": {
-            "logo": null
+            "logo": "images/football/fa-womens-national-league-division-one-south-west/torquay_united.webp"
         },
         "location": {
             "county": null,
@@ -2948,7 +2948,7 @@
         "validated": "Yes",
         "age_group": "Senior",
         "branding": {
-            "logo": null
+            "logo": "images/football/fa-womens-national-league-division-one-south-west/wycombe_wanderers.webp"
         },
         "location": {
             "county": null,
