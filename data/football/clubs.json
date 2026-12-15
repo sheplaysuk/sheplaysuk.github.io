@@ -97,9 +97,9 @@
         "location": {
             "county": "Greater London",
             "stadium": "Stamford Bridge / Kingsmeadow",
-            "postcode": "KT1 3PB",
-            "latitude": 51.405102,
-            "longitude": -0.281984
+            "postcode": "SW6 1HS",
+            "latitude": 51.4818980749,
+            "longitude": -0.1911361478
         },
         "contact": {
             "website": "https://www.chelseafc.com/en/matches/womens-team-fixtures-and-results",
@@ -572,10 +572,10 @@
         },
         "location": {
             "county": "Hampshire",
-            "stadium": "Westleigh Park",
-            "postcode": "PO9 5TH",
-            "latitude": 50.8661,
-            "longitude": -0.9743
+            "stadium": "Fratton Park",
+            "postcode": "PO4 8RA",
+            "latitude": 50.7964592089,
+            "longitude": -1.0637577067
         },
         "contact": {
             "website": "https://www.portsmouthfc.co.uk/teams/women",
@@ -628,10 +628,10 @@
         },
         "location": {
             "county": "Hampshire",
-            "stadium": "St Mary's Stadium",
-            "postcode": "SO14 5FP",
-            "latitude": 50.906052,
-            "longitude": -1.391692
+            "stadium": "Silverlake Stadium",
+            "postcode": "SO50 9HT",
+            "latitude": 50.9525697175,
+            "longitude": -1.3720461818
         },
         "contact": {
             "website": "https://www.southamptonfc.com/en/matches/mens-team?teamId=5rWqTSv5IrxHLIaTP8kJgM",
@@ -684,10 +684,10 @@
         },
         "location": {
             "county": "Lancashire",
-            "stadium": "Lancashire FA County Ground",
-            "postcode": "PR25 2LF",
-            "latitude": 53.693147,
-            "longitude": -2.693802
+            "stadium": "Turf Moor",
+            "postcode": "BB10 4BX",
+            "latitude": 53.7890228549,
+            "longitude": -2.230206021
         },
         "contact": {
             "website": "https://www.burnleyfootballclub.com/matches/women/fixtures",
@@ -740,7 +740,7 @@
         },
         "location": {
             "county": "West Yorkshire",
-            "stadium": "Horsfall Community Stadium",
+            "stadium": "Myra Shay",
             "postcode": "BD3 8QX",
             "latitude": 53.799135,
             "longitude": -1.727649
@@ -769,9 +769,9 @@
         "location": {
             "county": "East Yorkshire",
             "stadium": "Versa Sportswear Stadium",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "HU14 3AB",
+            "latitude": 53.717574,
+            "longitude": -0.500669
         },
         "contact": {
             "website": "https://hullcityladies.com/",
@@ -797,9 +797,9 @@
         "location": {
             "county": "Merseyside",
             "stadium": "Jericho Lane Football Hub",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "L17 5AR",
+            "latitude": 53.3667382725,
+            "longitude": -2.9386911162
         },
         "contact": {
             "website": "https://liverpoolfeds.com/",
@@ -825,9 +825,9 @@
         "location": {
             "county": "Leicestershire",
             "stadium": "Loughborough University Stadium",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "LE11 3TW",
+            "latitude": 52.7593420773,
+            "longitude": -1.2424163493
         },
         "contact": {
             "website": "https://www.lboro.ac.uk/sport/performance/lightning/football/",
@@ -852,10 +852,10 @@
         },
         "location": {
             "county": "North Yorkshire",
-            "stadium": "Stockton Town FC",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "stadium": "MAP Group UK Stadium, Stockton Town FC",
+            "postcode": "TS19 0QD",
+            "latitude": 54.5706552245,
+            "longitude": -1.3395604269
         },
         "contact": {
             "website": "https://www.mfc.co.uk/matches/womens",
@@ -881,9 +881,9 @@
         "location": {
             "county": "Warwickshire",
             "stadium": "Kilsby Lane",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "CV21 4EZ",
+            "latitude": 52.3534412583,
+            "longitude": -1.210386581
         },
         "contact": {
             "website": "https://www.rugbyboroughfc.co.uk/women/",
@@ -909,9 +909,9 @@
         "location": {
             "county": "West Midlands",
             "stadium": "The Guardian Warehousing Arena",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "WV13 3BB",
+            "latitude": 52.5917807688,
+            "longitude": -2.0656717264
         },
         "contact": {
             "website": "https://www.pitchero.com/clubs/sportingkhalsafootballclub3/teams/252516",
@@ -937,9 +937,9 @@
         "location": {
             "county": "Staffordshire",
             "stadium": "Wellbeing Park",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "ST15 0NF",
+            "latitude": 52.8921571484,
+            "longitude": -2.1915744469
         },
         "contact": {
             "website": "https://www.stokecityfc.com/club/women/",
@@ -965,9 +965,9 @@
         "location": {
             "county": "West Midlands",
             "stadium": "Valley Stadium",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "B42 2LR",
+            "latitude": 52.5313306111,
+            "longitude": -1.9051736145
         },
         "contact": {
             "website": "https://www.wba.co.uk/news/womens-team",
@@ -993,9 +993,9 @@
         "location": {
             "county": "West Midlands",
             "stadium": "SEAH Stadium",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "TF1 2NW",
+            "latitude": 52.6974421324,
+            "longitude": -2.5013452845
         },
         "contact": {
             "website": "https://www.wolves.co.uk/wolves-women/",
@@ -1020,10 +1020,10 @@
         },
         "location": {
             "county": "Dorset",
-            "stadium": "Ringwood Community Hub",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "stadium": "Bob Lucas Stadium",
+            "postcode": "DT4 9XJ",
+            "latitude": 50.6199672794,
+            "longitude": -2.4852890851
         },
         "contact": {
             "website": "https://www.afcb.co.uk/matches/women/",
@@ -1048,10 +1048,10 @@
         },
         "location": {
             "county": "Surrey",
-            "stadium": "Cherry Red Records Stadium",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "stadium": "Imperial Fields",
+            "postcode": "SM4 6BF",
+            "latitude": 51.393169125,
+            "longitude": -0.1721734235
         },
         "contact": {
             "website": "https://www.afcwimbledon.co.uk/women",
@@ -1077,9 +1077,9 @@
         "location": {
             "county": "Essex",
             "stadium": "New Lodge Stadium",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "CM12 9SA",
+            "latitude": 51.6214471449,
+            "longitude": 0.4038998108
         },
         "contact": {
             "website": "https://www.btfcwomen.co.uk/",
@@ -1105,9 +1105,9 @@
         "location": {
             "county": "Gloucestershire",
             "stadium": "Bishops Cleeve FC",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "GL52 3PD",
+            "latitude": 51.9376820729,
+            "longitude": -2.0570320022
         },
         "contact": {
             "website": "https://ctwomenfc.com/",
