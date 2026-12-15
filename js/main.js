@@ -160,7 +160,17 @@ document.addEventListener('DOMContentLoaded', () => {
         attribution: '&copy; OpenStreetMap contributors'
       }).addTo(map);
 
-      markerLayer = L.layerGroup().addTo(map);
+      // Group nearby club pins; rebuild clusters when filters change.
+      // Fall back to individual pins if the external plugin fails to load.
+      markerLayer = (typeof L.markerClusterGroup === 'function'
+        ? L.markerClusterGroup({
+            maxClusterRadius: 50,
+            spiderfyOnMaxZoom: true,
+            showCoverageOnHover: false,
+            zoomToBoundsOnClick: true,
+            removeOutsideVisibleBounds: true
+          })
+        : L.layerGroup()).addTo(map);
 
       // 2. THEN apply bounds
       const southWest = L.latLng(48.5, -12);
@@ -201,7 +211,8 @@ document.addEventListener('DOMContentLoaded', () => {
         const clickedClub = allClubs.find(c => c.id === this.clubId);
         if (!clickedClub) return;
         openClubPanel(clickedClub);
-        map.setView([lat, lng], 13);
+        // Keep close-up and spiderfied markers visible when opening a club.
+        if (map.getZoom() < 13) map.setView([lat, lng], 13);
       });
 
       bounds.push([lat, lng]);

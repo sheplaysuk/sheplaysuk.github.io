@@ -455,3 +455,15 @@ main {
 .postcode-note, #postcodeStatus { margin-top:8px; font-size:.9rem; }
 .club-distance { color:var(--primary); font-weight:600; }
 @media (max-width:900px) { #postcodeForm { flex-direction:column; align-items:stretch; } .postcode-field { flex:auto; } .postcode-field input,.postcode-field select,#postcodeForm button { font-size:16px; } }
+
+
+/* ===== MAP MARKER CLUSTERS ===== */
+/* Scoped to the map; override the plugin's default traffic-light colours. */
+#mapContainer .marker-cluster {
+    background-color: rgba(27, 40, 100, 0.25);
+}
+#mapContainer .marker-cluster div {
+    background-color: var(--primary);
+    color: white;
+    font-weight: 600;
+}
