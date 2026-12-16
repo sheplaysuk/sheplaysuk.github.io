@@ -1,6 +1,7 @@
 document.addEventListener('DOMContentLoaded', () => {
   // ===== DOM REFERENCES =====
   const clubList = document.getElementById('clubResults');
+  const sportFilter = document.getElementById('sportFilter');
   const leagueFilter = document.getElementById('leagueFilter');
   const locationFilter = document.getElementById('locationFilter');
   const ageGroupFilter = document.getElementById('ageGroupFilter');
@@ -60,6 +61,13 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!sports.has(selectedSport)) selectedSport = '';
     sportTiles.replaceChildren();
     const choices = [...sports].sort((a,b) => a[1].localeCompare(b[1]));
+    // Both controls use the same validated sports and case-insensitive keys.
+    sportFilter.replaceChildren();
+    for (const [key, label] of [['', 'All Sports'], ...choices]) {
+      const option = element('option', label);
+      option.value = key;
+      sportFilter.append(option);
+    }
     choices.push(['', 'All Sports']);
     for (const [key, label] of choices) {
       const button = element('button', null, 'sport-tile');
@@ -68,21 +76,25 @@ document.addEventListener('DOMContentLoaded', () => {
       const symbol = element('span', key ? (Object.hasOwn(sportIcons, key) ? sportIcons[key] : '🏅') : '🏆', 'sport-tile-icon');
       symbol.setAttribute('aria-hidden', 'true');
       button.append(symbol, element('span', label, 'sport-tile-label'));
-      button.addEventListener('click', () => {
-        if (!ready || selectedSport === key) return;
-        selectedSport = key;
-        // Preserve postcode, radius and compatible filters; close stale club details.
-        populateFilters(clubsForSport());
-        panel?.classList.remove('open');
-        updateSportSelection();
-        applyFilterAndRender();
-      });
+      button.addEventListener('click', () => selectSport(key));
       sportTiles.append(button);
     }
     updateSportSelection();
   }
 
+  // One selection handler keeps tiles, sidebar and results in sync.
+  function selectSport(key) {
+    if (!ready || selectedSport === key) return;
+    selectedSport = key;
+    // Preserve postcode, radius and compatible filters; close stale club details.
+    populateFilters(clubsForSport());
+    panel?.classList.remove('open');
+    updateSportSelection();
+    applyFilterAndRender();
+  }
+
   function updateSportSelection() {
+    sportFilter.value = selectedSport;
     for (const button of sportTiles.children) {
       button.setAttribute('aria-pressed', String(button.dataset.sport === selectedSport));
     }
@@ -343,6 +355,8 @@ document.addEventListener('DOMContentLoaded', () => {
     ready = false;
     status.textContent = 'Loading clubs…';
     sportStatus.textContent = 'Loading sports…';
+    sportFilter.disabled = true;
+    sportFilter.replaceChildren(element('option', 'Loading sports…'));
     sportTiles.replaceChildren();
     retry.hidden = true;
     try {
@@ -365,6 +379,7 @@ document.addEventListener('DOMContentLoaded', () => {
       populateFilters(clubsForSport());
       try { initMap(); } catch (err) { console.error('Map unavailable', err); }
       ready = true;
+      sportFilter.disabled = false;
       applyFilterAndRender();
     } catch (err) {
       ready = false;
@@ -374,6 +389,8 @@ document.addEventListener('DOMContentLoaded', () => {
       status.textContent = 'Unable to load clubs. Please try again.';
       sportTiles.replaceChildren();
       sportStatus.textContent = 'Unable to load sports. Use Try again below.';
+      sportFilter.disabled = true;
+      sportFilter.replaceChildren(element('option', 'Sports unavailable'));
       retry.hidden = false;
     }
   }
@@ -684,6 +701,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  sportFilter.addEventListener('change', () => selectSport(sportFilter.value));
   if (leagueFilter) leagueFilter.addEventListener('change', applyFilterAndRender);
   if (locationFilter) locationFilter.addEventListener('change', applyFilterAndRender);
   if (ageGroupFilter) ageGroupFilter.addEventListener('change', applyFilterAndRender);
