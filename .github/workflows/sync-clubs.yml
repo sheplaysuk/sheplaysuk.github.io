@@ -3,7 +3,7 @@ name: Sync Clubs and Deploy Website
 on:
   workflow_dispatch:
   schedule:
-    - cron: '7,22,37,52 * * * *'
+    - cron: '17 4 * * *'
   push:
     branches:
       - main
