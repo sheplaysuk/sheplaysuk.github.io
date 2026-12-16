@@ -23,12 +23,12 @@
 <header class="hero">
     <div class="hero-content">
         <h1>She Plays UK</h1>
-        <h2>Find your place in Women's Football</h2>
+        <h2>Find your place in Women's Sport</h2>
         <p class="hero-text">
             From grassroots to the elite, discover clubs, pathways and opportunities across the UK.
         </p>
         <div class="hero-buttons">
-            <a href="#searchSection" class="primary-btn">Find A Club</a>
+            <a href="#sportSection" class="primary-btn">Find A Club</a>
             <!-- Commented out until Pathways and other Menu Options are available-->
             <!-- <a href="#pathways" class="secondary-btn">Explore Pathways</a>-->
         </div>
@@ -52,9 +52,16 @@
         </div>
     </div>
 </section>-->
-<!-- This section of code focuses on the search bar of the site -->
+<!-- Step 1: sports are generated from validated database records. -->
+<section class="sport-section" id="sportSection" aria-labelledby="sportHeading">
+    <h2 id="sportHeading">Step 1. Choose your sport</h2>
+    <p>What sport are you interested in?</p>
+    <div id="sportTiles" class="sport-tiles" role="group" aria-label="Choose a sport"></div>
+    <p id="sportStatus" role="status">Loading sports…</p>
+</section>
+<!-- Step 2: search by name or postcode, within the selected sport. -->
 <section class="search-section" id="searchSection">
-    <h2>Find your local Football Club</h2>
+    <h2 id="searchHeading">Step 2. Find your local clubs</h2>
     <form id="searchForm" role="search">
         <input type="text" id="search" class="searchLabel" placeholder="Search clubs by name or county..."
                aria-label="Search clubs by name or county">

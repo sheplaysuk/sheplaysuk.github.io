@@ -34,6 +34,62 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ===== DATA & STATE =====
   let allClubs = [];
+  // Empty selection means All Sports. Keys are case-insensitive.
+  let selectedSport = '';
+  const sportTiles = document.getElementById('sportTiles');
+  const sportStatus = document.getElementById('sportStatus');
+  const searchHeading = document.getElementById('searchHeading');
+  const sportKey = club => text(club.sport).toLowerCase();
+  const sportIcons = {
+    football: '⚽', rugby: '🏉', 'rugby union': '🏉', 'rugby league': '🏉',
+    cricket: '🏏', netball: '🏐', hockey: '🏑', basketball: '🏀',
+    volleyball: '🏐', 'ice hockey': '🏒', 'american football': '🏈', lacrosse: '🥍'
+  };
+
+  function clubsForSport() {
+    return allClubs.filter(club => !selectedSport || sportKey(club) === selectedSport);
+  }
+
+  // Create accessible buttons from available sports, never from unvalidated records.
+  function populateSports() {
+    const sports = new Map();
+    allClubs.forEach(club => {
+      const key = sportKey(club);
+      if (key && !sports.has(key)) sports.set(key, text(club.sport));
+    });
+    if (!sports.has(selectedSport)) selectedSport = '';
+    sportTiles.replaceChildren();
+    const choices = [...sports].sort((a,b) => a[1].localeCompare(b[1]));
+    choices.push(['', 'All Sports']);
+    for (const [key, label] of choices) {
+      const button = element('button', null, 'sport-tile');
+      button.type = 'button';
+      button.dataset.sport = key;
+      const symbol = element('span', key ? (Object.hasOwn(sportIcons, key) ? sportIcons[key] : '🏅') : '🏆', 'sport-tile-icon');
+      symbol.setAttribute('aria-hidden', 'true');
+      button.append(symbol, element('span', label, 'sport-tile-label'));
+      button.addEventListener('click', () => {
+        if (!ready || selectedSport === key) return;
+        selectedSport = key;
+        // Preserve postcode, radius and compatible filters; close stale club details.
+        populateFilters(clubsForSport());
+        panel?.classList.remove('open');
+        updateSportSelection();
+        applyFilterAndRender();
+      });
+      sportTiles.append(button);
+    }
+    updateSportSelection();
+  }
+
+  function updateSportSelection() {
+    for (const button of sportTiles.children) {
+      button.setAttribute('aria-pressed', String(button.dataset.sport === selectedSport));
+    }
+    const label = selectedSport ? text(clubsForSport()[0]?.sport) : '';
+    searchHeading.textContent = label ? `Step 2. Find your local ${label.toLowerCase()} clubs` : 'Step 2. Find your local clubs';
+    sportStatus.textContent = allClubs.length ? (label ? `Showing ${label} clubs.` : 'Showing all sports.') : 'No validated clubs are currently available.';
+  }
   let ready = false;
   const status = document.getElementById("clubStatus");
   const retry = document.getElementById("retryClubs");
@@ -226,6 +282,8 @@ document.addEventListener('DOMContentLoaded', () => {
   async function loadClubs() {
     ready = false;
     status.textContent = 'Loading clubs…';
+    sportStatus.textContent = 'Loading sports…';
+    sportTiles.replaceChildren();
     retry.hidden = true;
     try {
       const res = await fetch('data/clubs.json', {cache: 'no-cache'});
@@ -243,7 +301,8 @@ document.addEventListener('DOMContentLoaded', () => {
       // Exclude unvalidated clubs before building filters, lists or map markers.
       // Missing, blank and No values are hidden by default.
       allClubs = allClubs.filter(club => text(club.validated).toLowerCase() === 'yes');
-      populateFilters(allClubs);
+      populateSports();
+      populateFilters(clubsForSport());
       try { initMap(); } catch (err) { console.error('Map unavailable', err); }
       ready = true;
       applyFilterAndRender();
@@ -253,6 +312,8 @@ document.addEventListener('DOMContentLoaded', () => {
       clubList.replaceChildren();
       document.getElementById('pagination')?.replaceChildren();
       status.textContent = 'Unable to load clubs. Please try again.';
+      sportTiles.replaceChildren();
+      sportStatus.textContent = 'Unable to load sports. Use Try again below.';
       retry.hidden = false;
     }
   }
@@ -278,6 +339,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function fillSelect(selectEl, items, defaultLabel) {
     if (!selectEl) return;
+    // Keep the current filter only if it is available for the new sport.
+    const previous = selectEl.value;
     const first = element("option", defaultLabel);
     first.value = "";
     selectEl.replaceChildren(first);
@@ -287,6 +350,7 @@ document.addEventListener('DOMContentLoaded', () => {
       opt.textContent = item;
       selectEl.appendChild(opt);
     });
+    selectEl.value = items.includes(previous) ? previous : "";
   }
 
   // ===== SORTING =====
@@ -302,7 +366,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // Group by sport, then tier, league and club name.
   function sortByLeagueThenAlphabetical(clubs) {
     return [...clubs].sort((a, b) => {
-      const sportOrder = text(a.sport).localeCompare(text(b.sport));
+      const sportOrder = sportKey(a).localeCompare(sportKey(b));
       if (sportOrder !== 0) return sportOrder;
 
       const tierA = getClubTier(a);
@@ -345,7 +409,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const searchValue = (searchInput?.value || '').trim().toLowerCase();
     const sortMethod = sortSelect?.value || "league";
 
-    const filtered = allClubs.filter(club => {
+    const filtered = clubsForSport().filter(club => {
       const matchesSearch =
         !searchValue ||
         club.name.toLowerCase().includes(searchValue) ||
