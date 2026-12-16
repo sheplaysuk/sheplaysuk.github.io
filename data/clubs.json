@@ -3225,7 +3225,7 @@
         "name": "Barnsley",
         "league": "Championship North 1",
         "tier": 2,
-        "validated": "No",
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/rugby/championship-north-1/barnsley.png"
@@ -3233,18 +3233,18 @@
         "location": {
             "county": "South Yorkshire",
             "stadium": "Shaw Lane Sports Club",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "S70 6HZ",
+            "latitude": 53.5486698731,
+            "longitude": -1.4962541894
         },
         "contact": {
             "website": "https://www.facebook.com/BarnsleyLadies/?ref=_xav_ig_profile_page_web#",
             "social_link": "https://www.instagram.com/barnsleyladies_rufc/"
         },
         "attributes": {
-            "beginner_friendly": null,
-            "youth_teams": null,
-            "join_method": null
+            "beginner_friendly": "Yes",
+            "youth_teams": "Yes",
+            "join_method": "Email"
         }
     },
     {
@@ -3281,7 +3281,7 @@
         "name": "Buckingham Swans",
         "league": "Championship North 1",
         "tier": 2,
-        "validated": "No",
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/rugby/championship-north-1/buckingham-swans.png"
@@ -3289,18 +3289,18 @@
         "location": {
             "county": "Buckinghamshire",
             "stadium": "Floyd Field",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "MK18 1RF",
+            "latitude": 52.0124932067,
+            "longitude": -0.9789596361
         },
         "contact": {
             "website": "https://www.pitchero.com/clubs/buckingham/teams/14292",
             "social_link": "https://www.instagram.com/buckinghamswans/"
         },
         "attributes": {
-            "beginner_friendly": null,
-            "youth_teams": null,
-            "join_method": null
+            "beginner_friendly": "Yes",
+            "youth_teams": "Yes",
+            "join_method": "Turn up to training"
         }
     },
     {
@@ -3309,26 +3309,26 @@
         "name": "Bury St Edmunds",
         "league": "Championship North 1",
         "tier": 2,
-        "validated": "No",
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/rugby/championship-north-1/bury-st-edmunds.png"
         },
         "location": {
             "county": "Suffolk",
-            "stadium": "Bury St Edmunds RUFC",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "stadium": "The Greene King IPA Haberden",
+            "postcode": "IP33 2BL",
+            "latitude": 52.2400687411,
+            "longitude": 0.7279401248
         },
         "contact": {
             "website": "https://www.bserugby.co.uk/teams/17875",
             "social_link": "https://www.instagram.com/bserufc/"
         },
         "attributes": {
-            "beginner_friendly": null,
-            "youth_teams": null,
-            "join_method": null
+            "beginner_friendly": "Yes",
+            "youth_teams": "Yes",
+            "join_method": "Email"
         }
     },
     {
@@ -3337,7 +3337,7 @@
         "name": "Cheltenham Tigers",
         "league": "Championship North 1",
         "tier": 2,
-        "validated": "No",
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/rugby/championship-north-1/cheltenham-tigers.png"
@@ -3345,18 +3345,18 @@
         "location": {
             "county": "Gloucestershire",
             "stadium": "Newlands Park",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "GL52 3PE",
+            "latitude": 51.9317974618,
+            "longitude": -2.0647028014
         },
         "contact": {
             "website": "https://cheltenhamtigers.co.uk/teams/womens-rugby/the-womens-team/",
             "social_link": "https://www.instagram.com/chelttigerswrfc/"
         },
         "attributes": {
-            "beginner_friendly": null,
-            "youth_teams": null,
-            "join_method": null
+            "beginner_friendly": "Yes",
+            "youth_teams": "Yes",
+            "join_method": "Email"
         }
     },
     {
@@ -3365,7 +3365,7 @@
         "name": "Kenilworth",
         "league": "Championship North 1",
         "tier": 2,
-        "validated": "No",
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/rugby/championship-north-1/kenilworth.png"
@@ -3373,18 +3373,18 @@
         "location": {
             "county": "Warwickshire",
             "stadium": "Kenilworth Rugby Club",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "CV8 2AJ",
+            "latitude": 52.3367502433,
+            "longitude": -1.5605320747
         },
         "contact": {
             "website": "https://www.kenilworthrugby.co.uk/teams/kenilworth-women/458919/profile",
             "social_link": "https://www.instagram.com/kenilworthwomensrugby/"
         },
         "attributes": {
-            "beginner_friendly": null,
-            "youth_teams": null,
-            "join_method": null
+            "beginner_friendly": "Yes",
+            "youth_teams": "Yes",
+            "join_method": "Email"
         }
     },
     {
@@ -3393,7 +3393,7 @@
         "name": "Lichfield",
         "league": "Championship North 1",
         "tier": 2,
-        "validated": "No",
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/rugby/championship-north-1/lichfield.png"
@@ -3401,18 +3401,18 @@
         "location": {
             "county": "Staffordshire",
             "stadium": "Cooke Fields",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "WS14 9JE",
+            "latitude": 52.6719297241,
+            "longitude": -1.7980578087
         },
         "contact": {
             "website": "https://www.facebook.com/LichladiesRFC/?locale=en_GB",
             "social_link": "https://www.instagram.com/lichladiesrugby/"
         },
         "attributes": {
-            "beginner_friendly": null,
-            "youth_teams": null,
-            "join_method": null
+            "beginner_friendly": "Yes",
+            "youth_teams": "Yes",
+            "join_method": "Email"
         }
     },
     {
@@ -3449,7 +3449,7 @@
         "name": "Sale FC 1861",
         "league": "Championship North 1",
         "tier": 2,
-        "validated": "No",
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/rugby/championship-north-1/sale-fc.png"
@@ -3457,18 +3457,18 @@
         "location": {
             "county": "Cheshire",
             "stadium": "Heywood Road",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "M33 3WB",
+            "latitude": 53.4166725353,
+            "longitude": -2.3216866199
         },
         "contact": {
             "website": "https://www.facebook.com/Sale1861Women/",
             "social_link": "https://www.instagram.com/salefc1861women/"
         },
         "attributes": {
-            "beginner_friendly": null,
-            "youth_teams": null,
-            "join_method": null
+            "beginner_friendly": "Yes",
+            "youth_teams": "Yes",
+            "join_method": "Email"
         }
     },
     {
@@ -3477,7 +3477,7 @@
         "name": "West Park Leeds",
         "league": "Championship North 1",
         "tier": 2,
-        "validated": "No",
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/rugby/championship-north-1/west-park-leeds.png"
@@ -3485,18 +3485,18 @@
         "location": {
             "county": "West Yorkshire",
             "stadium": "The Sycamores",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "LS16 9JR",
+            "latitude": 53.8765826345,
+            "longitude": -1.6046817301
         },
         "contact": {
             "website": "https://westparkleeds.com/teams/womens-1st-xv-team/#team_info",
             "social_link": "https://www.instagram.com/westparkleeds_women/"
         },
         "attributes": {
-            "beginner_friendly": null,
-            "youth_teams": null,
-            "join_method": null
+            "beginner_friendly": "Yes",
+            "youth_teams": "Yes",
+            "join_method": "Turn up to training"
         }
     },
     {
@@ -3512,10 +3512,10 @@
         },
         "location": {
             "county": "Somerset",
-            "stadium": "Bath Rugby Club",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "stadium": "Lambridge Training Ground",
+            "postcode": "BA1 6BD",
+            "latitude": 51.39573619,
+            "longitude": -2.3416925268
         },
         "contact": {
             "website": "https://www.bathrugbyladies.co.uk/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGn5TBdY63R49e-_2LeJR9KQUDzvsTtdkEhS_InBRLwEgcWLam5vRUj8O-ESiw_aem_Nhs_HQ6BGTKzKPKKgN0vrg&brid=9PE7odGQscw_fLjh_ZUA8w",
@@ -3530,20 +3530,20 @@
     {
         "id": 128,
         "sport": "Rugby Union",
-        "name": "Exeter University II",
+        "name": "Exeter University",
         "league": "Championship South 1",
         "tier": 2,
         "validated": "No",
         "age_group": "Senior",
         "branding": {
-            "logo": "images/rugby/championship-south-1/exeter-university.png"
+            "logo": "images/rugby/championship-south-1/exeter_university.png"
         },
         "location": {
             "county": "Devon",
             "stadium": "University of Exeter Sports Park",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "EX3 0LY",
+            "latitude": 50.6924824684,
+            "longitude": -3.4739655354
         },
         "contact": {
             "website": "https://www.eurfc.co.uk/teams/228358",
@@ -3620,14 +3620,14 @@
         "validated": "No",
         "age_group": "Senior",
         "branding": {
-            "logo": "images/rugby/championship-south-1/north-bristol.png"
+            "logo": "images/rugby/championship-south-1/north_bristol.png"
         },
         "location": {
             "county": "Bristol",
-            "stadium": "North Bristol RFC",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "stadium": "Oaklands",
+            "postcode": "BS32 4AG",
+            "latitude": 51.5491489313,
+            "longitude": -2.5732654549
         },
         "contact": {
             "website": "http://www.northbristolrfc.co.uk/ladies-first-xv.html",
@@ -3648,14 +3648,14 @@
         "validated": "No",
         "age_group": "Senior",
         "branding": {
-            "logo": "images/rugby/championship-south-1/old-albanians.png"
+            "logo": "images/rugby/championship-south-1/old_albanians.png"
         },
         "location": {
             "county": "Hertfordshire",
-            "stadium": "Harpenden Road",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "stadium": "Woollams Playing Fields",
+            "postcode": "AL3 6BB",
+            "latitude": 51.7772707185,
+            "longitude": -0.334572108
         },
         "contact": {
             "website": "https://www.oarugby.com/teams/274036",
@@ -3681,9 +3681,9 @@
         "location": {
             "county": "Greater London",
             "stadium": "Richmond Athletic Ground",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "TW9 2SF",
+            "latitude": 51.4657560296,
+            "longitude": -0.3036016902
         },
         "contact": {
             "website": "https://www.richmondfc.co.uk/teams/254057",
@@ -3736,10 +3736,10 @@
         },
         "location": {
             "county": "Essex",
-            "stadium": "Long Lane",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "stadium": "Oakfield",
+            "postcode": "RM16 2QH",
+            "latitude": 51.4954812595,
+            "longitude": 0.3495581579
         },
         "contact": {
             "website": "https://www.thurrockrfc.com/teams/155567",
@@ -3760,23 +3760,23 @@
         "validated": "No",
         "age_group": "Senior",
         "branding": {
-            "logo": "images/rugby/championship-south-1/trojans-1.png"
+            "logo": "images/rugby/championship-south-1/trojans.png"
         },
         "location": {
             "county": "Hampshire",
             "stadium": "Trojans RFC",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "SO50 9HT",
+            "latitude": 50.9512115818,
+            "longitude": -1.3823119008
         },
         "contact": {
-            "website": "https://trojansfc.rfu.club/teams/trojans-women-i/5121/profile",
+            "website": "https://trojansfc.rfu.club/",
             "social_link": "https://www.instagram.com/trojanswomensrugby/"
         },
         "attributes": {
-            "beginner_friendly": null,
-            "youth_teams": null,
-            "join_method": null
+            "beginner_friendly": "Yes",
+            "youth_teams": "Yes",
+            "join_method": "Social Media"
         }
     },
     {
@@ -3922,29 +3922,29 @@
     {
         "id": 142,
         "sport": "Rugby Union",
-        "name": "Shelford Ladies",
+        "name": "Shelford",
         "league": "Championship North 1",
         "tier": 2,
-        "validated": "No",
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
-            "logo": null
+            "logo": "images/rugby/championship-north-1/shelford.webp"
         },
         "location": {
             "county": "Cambridgeshire",
-            "stadium": null,
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "stadium": "The Davey Field",
+            "postcode": "CB22 5JJ",
+            "latitude": 52.1587219362,
+            "longitude": 0.1222249346
         },
         "contact": {
-            "website": null,
-            "social_link": null
+            "website": "https://shelfordrugby.co.uk/teams/#teams-women",
+            "social_link": "https://www.instagram.com/shelfordrfcwomen/"
         },
         "attributes": {
-            "beginner_friendly": null,
-            "youth_teams": null,
-            "join_method": null
+            "beginner_friendly": "Yes",
+            "youth_teams": "Yes",
+            "join_method": "Email"
         }
     },
     {
@@ -4006,85 +4006,85 @@
     {
         "id": 145,
         "sport": "Rugby Union",
-        "name": "Driffield Women",
+        "name": "Driffield",
         "league": "Championship North 1",
         "tier": 2,
-        "validated": "No",
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
-            "logo": null
+            "logo": "images/rugby/championship-north-1/driffield.webp"
         },
         "location": {
-            "county": null,
-            "stadium": null,
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "county": "East Riding of Yorkshire",
+            "stadium": "Driffield Rugby Club",
+            "postcode": "YO25 9DW",
+            "latitude": 53.9949041666,
+            "longitude": -0.4532485359
         },
         "contact": {
-            "website": null,
-            "social_link": null
+            "website": "https://driffieldrufc.com/women-rugby/",
+            "social_link": "https://www.instagram.com/driffieldwomenandgirls/"
         },
         "attributes": {
-            "beginner_friendly": null,
-            "youth_teams": null,
-            "join_method": null
+            "beginner_friendly": "Yes",
+            "youth_teams": "Yes",
+            "join_method": "Email"
         }
     },
     {
         "id": 146,
         "sport": "Rugby Union",
-        "name": "Beckenham Ladies",
+        "name": "Beckenham",
         "league": "Championship South 1",
         "tier": 2,
         "validated": "No",
         "age_group": "Senior",
         "branding": {
-            "logo": null
+            "logo": "images/rugby/championship-south-1/beckenham.png"
         },
         "location": {
-            "county": null,
-            "stadium": null,
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "county": "Greater London",
+            "stadium": "Balmoral Avenue",
+            "postcode": "BR3 3RD",
+            "latitude": 51.3973636841,
+            "longitude": -0.0391272103
         },
         "contact": {
-            "website": null,
-            "social_link": null
+            "website": "https://www.beckenhamrfc.com/teams/14660",
+            "social_link": "https://www.instagram.com/beckenhamladiesrfc/"
         },
         "attributes": {
-            "beginner_friendly": null,
-            "youth_teams": null,
-            "join_method": null
+            "beginner_friendly": "Yes",
+            "youth_teams": "Yes",
+            "join_method": "Email"
         }
     },
     {
         "id": 147,
         "sport": "Rugby Union",
-        "name": "Ivybridge Women",
+        "name": "Ivybridge",
         "league": "Championship South 1",
         "tier": 2,
         "validated": "No",
         "age_group": "Senior",
         "branding": {
-            "logo": null
+            "logo": "images/rugby/championship-south-1/ivybridge.png"
         },
         "location": {
-            "county": null,
-            "stadium": null,
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "county": "Devon",
+            "stadium": "Ivybridge RFC",
+            "postcode": "PL21 0LR",
+            "latitude": 50.3901709309,
+            "longitude": -3.9038230898
         },
         "contact": {
-            "website": null,
-            "social_link": null
+            "website": "https://www.pitchero.com/clubs/ivybridge/teams/242144",
+            "social_link": "https://www.instagram.com/ivybridgerfcwomen/"
         },
         "attributes": {
-            "beginner_friendly": null,
-            "youth_teams": null,
-            "join_method": null
+            "beginner_friendly": "Yes",
+            "youth_teams": "Yes",
+            "join_method": "Social Media"
         }
     },
     {
