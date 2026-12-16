@@ -260,7 +260,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ===== FILTER POPULATION =====
   function populateFilters(clubs) {
-    const leagues = [...new Set(clubs.map(c => c.league).filter(Boolean))];
+    // Use the same league hierarchy as the club results.
+    const leagues = [...new Set(
+      sortByLeagueThenAlphabetical(clubs).map(c => c.league).filter(Boolean)
+    )];
     const locations = [...new Set(clubs.map(c => c.location?.county).filter(Boolean))];
     const ageGroups = [...new Set(clubs.map(c => c.age_group).filter(Boolean))];
     const beginnerFriendly = [...new Set(clubs.map(c => c.attributes?.beginner_friendly || c.beginner_friendly).filter(Boolean))];
@@ -287,33 +290,31 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // ===== SORTING =====
-  const leagueOrder = [
-    "Women's Super League",
-    "Women's Super League 2",
-    "FA Women's National League - Northern Premier Division",
-    "FA Women's National League - Southern Premier Division",
-    "FA Women's National League - Division One North",
-    "FA Women's National League - Division One Midlands",
-    "FA Women's National League - Division One South East",
-    "FA Women's National League - Division One South West"
-  ];
 
+  // Missing or invalid tiers are placed last.
+  function getClubTier(club) {
+    const value = club.tier;
+    if (typeof value !== 'number' && typeof value !== 'string') return Infinity;
+    const tier = Number(value);
+    return Number.isSafeInteger(tier) && tier >= 1 ? tier : Infinity;
+  }
+
+  // Group by sport, then tier, league and club name.
   function sortByLeagueThenAlphabetical(clubs) {
     return [...clubs].sort((a, b) => {
-      const leagueA = leagueOrder.includes(a.league) ? leagueOrder.indexOf(a.league) : leagueOrder.length;
-      const leagueB = leagueOrder.includes(b.league) ? leagueOrder.indexOf(b.league) : leagueOrder.length;
+      const sportOrder = text(a.sport).localeCompare(text(b.sport));
+      if (sportOrder !== 0) return sportOrder;
 
-      // League order first
-      if (leagueA !== leagueB) {
-        return leagueA - leagueB;
-      }
+      const tierA = getClubTier(a);
+      const tierB = getClubTier(b);
+      if (tierA !== tierB) return tierA - tierB;
 
-      // Alphabetical inside each league
+      const leagueOrder = text(a.league).localeCompare(text(b.league));
+      if (leagueOrder !== 0) return leagueOrder;
+
       return a.name.localeCompare(b.name);
     });
   }
-
-
 
   function sortClubs(clubs, method) {
     switch (method) {
