@@ -184,11 +184,6 @@ document.addEventListener('DOMContentLoaded', () => {
         map.panInsideBounds(bounds, { animate: false });
       });
 
-      L.imageOverlay('assets/uk-fade-mask.png', [[48, -12], [62, 4]], {
-        opacity: 1,
-        interactive: false
-      }).addTo(map);
-
     }
   }
 

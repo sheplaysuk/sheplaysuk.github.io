@@ -1,0 +1,21 @@
+# IDE configuration
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Temporary database files
+data/*.tmp
+
+# Local deployment output
+_site/
+
+# Environment variables
+.env
+.env.*
