@@ -457,16 +457,18 @@ main {
 @media (max-width:900px) { #postcodeForm { flex-direction:column; align-items:stretch; } .postcode-field { flex:auto; } .postcode-field input,.postcode-field select,#postcodeForm button { font-size:16px; } }
 
 
-/* ===== MAP MARKER CLUSTERS ===== */
-/* Scoped to the map; override the plugin's default traffic-light colours. */
-#mapContainer .marker-cluster {
-    background-color: rgba(27, 40, 100, 0.25);
-}
-#mapContainer .marker-cluster div {
-    background-color: var(--primary);
-    color: white;
-    font-weight: 600;
-}
+/* Stages 2.5.5–2.5.7: sport-coloured pins, clusters and map legend. */
+.sport-map-pin { background: none; border: 0; }
+.sport-map-pin svg { display: block; filter: drop-shadow(0 2px 2px rgba(0,0,0,.35)); }
+.sport-map-cluster { background: none; border: 0; }
+.sport-cluster-disc { display: flex; align-items: center; justify-content: center; width: 34px; height: 34px; margin: 5px; border-radius: 50%; background: var(--cluster-colour); box-shadow: 0 0 0 5px color-mix(in srgb, var(--cluster-colour) 28%, transparent); color: white; font: 700 13px/1 Arial, sans-serif; text-shadow: 0 1px 2px #000; }
+.map-legend { background: white; border-radius: 12px; padding: 12px 18px; margin-top: 10px; }
+.map-legend summary { cursor: pointer; font-weight: 700; color: var(--primary); }
+.map-legend ul { display: flex; flex-wrap: wrap; gap: 10px 24px; list-style: none; margin-top: 10px; }
+.map-legend li { display: flex; align-items: center; gap: 8px; }
+.legend-pin { width: 14px; height: 14px; background: var(--legend-colour); border-radius: 50% 50% 50% 0; transform: rotate(-45deg); flex-shrink: 0; }
+.legend-cluster { width: 16px; height: 16px; border-radius: 50%; background: var(--legend-colour); box-shadow: 0 0 0 3px #d8dbe6; flex-shrink: 0; }
+#mapLegendNote { font-size: .9rem; margin-top: 8px; }
 
 /* Stages 2.5.3–2.5.4: sport-first discovery, using the existing brand palette. */
 .sport-section { background: white; padding: 30px; border-radius: 20px; margin: 0 0 24px; scroll-margin-top: 16px; }

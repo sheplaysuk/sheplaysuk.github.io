@@ -81,7 +81,13 @@
     <p id="postcodeStatus" role="status"></p>
 </section>
 <p class="announcement">16/12/2026: All WSL, WSL2 and FA National League teams are currently available on the interactive map.</p>
-<div id="mapContainer"></div><br/>
+<div id="mapContainer" aria-label="Club locations map"></div>
+<!-- The legend describes only clubs with valid coordinates in the current results. -->
+<details id="mapLegend" class="map-legend" open hidden>
+    <summary>Map legend</summary>
+    <ul id="mapLegendItems"></ul>
+    <p id="mapLegendNote"></p>
+</details><br/>
 <!-- This section of code covers the main part of the site, the Sidebar and Club Lists -->
 <div class="content-container">
     <aside class="sidebar" aria-label="Filters">

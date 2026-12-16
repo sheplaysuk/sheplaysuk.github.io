@@ -202,6 +202,55 @@ document.addEventListener('DOMContentLoaded', () => {
   // ===== MAP =====
   let map;
   let markerLayer;
+  // One palette for pins, clusters and legend. Unknown sports use grey.
+  const sportColours = Object.freeze({
+    football: '#2563eb', rugby: '#dc2626', 'rugby union': '#dc2626',
+    cricket: '#16a34a', netball: '#9333ea', hockey: '#ea580c',
+    basketball: '#ca8a04', volleyball: '#0891b2', 'rugby league': '#be185d',
+    'ice hockey': '#475569', 'american football': '#78350f', lacrosse: '#0f766e'
+  });
+  const mixedColour = '#1b2864';
+  const colourForSport = key => Object.hasOwn(sportColours, key) ? sportColours[key] : '#737373';
+  const legend = document.getElementById('mapLegend');
+  const legendItems = document.getElementById('mapLegendItems');
+  const legendNote = document.getElementById('mapLegendNote');
+  // Start collapsed on mobile; allow visitors to open or close it themselves.
+  legend.open = !mobileFilters.matches;
+
+  function sportPin(key) {
+    // Only trusted palette values enter the SVG, never spreadsheet text.
+    const colour = colourForSport(key);
+    return L.divIcon({className: 'sport-map-pin', iconSize: [30, 40], iconAnchor: [15, 39],
+      html: `<svg width="30" height="40" viewBox="0 0 32 42" aria-hidden="true"><path d="M16 40 C13 33 2 23 2 16 A14 14 0 1 1 30 16 C30 23 19 33 16 40Z" fill="${colour}" stroke="white" stroke-width="1.5"/><circle cx="16" cy="15" r="4.5" fill="white"/></svg>`});
+  }
+
+  function clusterIcon(cluster) {
+    const sports = new Set(cluster.getAllChildMarkers().map(marker => marker.options.sportKey));
+    const colour = sports.size === 1 ? colourForSport(sports.values().next().value) : mixedColour;
+    const count = cluster.getChildCount();
+    return L.divIcon({className: 'sport-map-cluster', iconSize: [44, 44],
+      html: `<span class="sport-cluster-disc" style="--cluster-colour:${colour}">${count}</span>`});
+  }
+
+  function updateMapLegend(mappedSports, total, mappedCount) {
+    legendItems.replaceChildren();
+    function addEntry(label, colour, cluster = false) {
+      const item = element('li');
+      const swatch = element('span', null, cluster ? 'legend-cluster' : 'legend-pin');
+      swatch.style.setProperty('--legend-colour', colour);
+      swatch.setAttribute('aria-hidden', 'true');
+      item.append(swatch, element('span', label));
+      legendItems.append(item);
+    }
+    [...mappedSports].sort((a,b) => a[1].localeCompare(b[1])).forEach(([key,label]) => addEntry(label, colourForSport(key)));
+    if (mappedSports.size > 1 && typeof L.markerClusterGroup === 'function') {
+      addEntry('Mixed sports cluster', mixedColour, true);
+    }
+    const missing = total - mappedCount;
+    legendNote.textContent = !mappedCount ? 'No club locations to display.' : `${mappedCount} club${mappedCount === 1 ? '' : 's'} on the map.`;
+    if (missing) legendNote.textContent += ` ${missing} matching club${missing === 1 ? ' has' : 's have'} no valid map location.`;
+    legend.hidden = false;
+  }
 
   function initMap() {
     const container = document.getElementById('mapContainer');
@@ -220,6 +269,7 @@ document.addEventListener('DOMContentLoaded', () => {
       // Fall back to individual pins if the external plugin fails to load.
       markerLayer = (typeof L.markerClusterGroup === 'function'
         ? L.markerClusterGroup({
+            iconCreateFunction: clusterIcon,
             maxClusterRadius: 50,
             spiderfyOnMaxZoom: true,
             showCoverageOnHover: false,
@@ -249,13 +299,21 @@ document.addEventListener('DOMContentLoaded', () => {
 
     markerLayer.clearLayers();
     const bounds = [];
+    const mappedSports = new Map();
 
     clubs.forEach(club => {
       const coords = coordinates(club);
       if (!coords) return;
       const [lat, lng] = coords;
 
-      const marker = L.marker([lat, lng]).addTo(markerLayer);
+      const key = sportKey(club);
+      // Assign metadata before adding to the cluster layer.
+      const marker = L.marker([lat, lng], {
+        icon: sportPin(key), sportKey: key,
+        title: `${club.name} — ${text(club.sport) || 'Other sport'}`,
+        alt: `${club.name} — ${text(club.sport) || 'Other sport'}`
+      }).addTo(markerLayer);
+      if (!mappedSports.has(key)) mappedSports.set(key, text(club.sport) || 'Other sport');
       marker.clubId = club.id;
 
       marker.on('click', function () {
@@ -268,6 +326,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
       bounds.push([lat, lng]);
     });
+
+    updateMapLegend(mappedSports, clubs.length, bounds.length);
 
     if (bounds.length > 0) {
       map.fitBounds(bounds, { padding: [40, 40] });
