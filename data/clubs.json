@@ -2966,5 +2966,1965 @@
             "youth_teams": "Unknown",
             "join_method": "Unknown"
         }
+    },
+    {
+        "id": 108,
+        "sport": "Rugby Union",
+        "name": "Bristol Bears",
+        "league": "Premiership Women's Rugby",
+        "tier": 1,
+        "validated": "Yes",
+        "age_group": "Senior",
+        "branding": {
+            "logo": "images/rugby/premiership-womens-rugby/bristol-bears.png"
+        },
+        "location": {
+            "county": "Bristol",
+            "stadium": "Ashton Gate Stadium",
+            "postcode": "BS3 2EJ",
+            "latitude": 51.4402252203,
+            "longitude": -2.6203341485
+        },
+        "contact": {
+            "website": "https://www.bristolbearsrugby.com/match-centre/teams/bristol-bears-women/players/",
+            "social_link": "https://www.instagram.com/bristolbearswomen/"
+        },
+        "attributes": {
+            "beginner_friendly": "No",
+            "youth_teams": "No",
+            "join_method": "Unknown"
+        }
+    },
+    {
+        "id": 109,
+        "sport": "Rugby Union",
+        "name": "Exeter Chiefs",
+        "league": "Premiership Women's Rugby",
+        "tier": 1,
+        "validated": "Yes",
+        "age_group": "Senior",
+        "branding": {
+            "logo": "images/rugby/premiership-womens-rugby/exeter-chiefs.png"
+        },
+        "location": {
+            "county": "Devon",
+            "stadium": "Sandy Park",
+            "postcode": "EX2 7NN",
+            "latitude": 50.7096109934,
+            "longitude": -3.4682330087
+        },
+        "contact": {
+            "website": "https://www.exeterchiefs.co.uk/club/womens-players",
+            "social_link": "https://www.instagram.com/exechiefswomen/"
+        },
+        "attributes": {
+            "beginner_friendly": "No",
+            "youth_teams": "No",
+            "join_method": "Unknown"
+        }
+    },
+    {
+        "id": 110,
+        "sport": "Rugby Union",
+        "name": "Gloucester-Hartpury",
+        "league": "Premiership Women's Rugby",
+        "tier": 1,
+        "validated": "Yes",
+        "age_group": "Senior",
+        "branding": {
+            "logo": "images/rugby/premiership-womens-rugby/gloucester-hartpury.png"
+        },
+        "location": {
+            "county": "Gloucestershire",
+            "stadium": "Kingsholm",
+            "postcode": "GL1 3AX",
+            "latitude": 51.8711567357,
+            "longitude": -2.2420943255
+        },
+        "contact": {
+            "website": "https://www.gloucesterrugby.co.uk/teams/women/squad-list",
+            "social_link": "https://www.instagram.com/gloucesterhartpury/"
+        },
+        "attributes": {
+            "beginner_friendly": "No",
+            "youth_teams": "No",
+            "join_method": "Unknown"
+        }
+    },
+    {
+        "id": 111,
+        "sport": "Rugby Union",
+        "name": "Harlequins",
+        "league": "Premiership Women's Rugby",
+        "tier": 1,
+        "validated": "Yes",
+        "age_group": "Senior",
+        "branding": {
+            "logo": "images/rugby/premiership-womens-rugby/harlequins.png"
+        },
+        "location": {
+            "county": "Greater London",
+            "stadium": "Twickenham Stoop",
+            "postcode": "TW2 7SX",
+            "latitude": 51.4506336848,
+            "longitude": -0.3441065723
+        },
+        "contact": {
+            "website": "https://www.quins.co.uk/team/womens-team",
+            "social_link": "https://www.instagram.com/harlequinswomen/"
+        },
+        "attributes": {
+            "beginner_friendly": "No",
+            "youth_teams": "No",
+            "join_method": "Unknown"
+        }
+    },
+    {
+        "id": 112,
+        "sport": "Rugby Union",
+        "name": "Leicester Tigers",
+        "league": "Premiership Women's Rugby",
+        "tier": 1,
+        "validated": "Yes",
+        "age_group": "Senior",
+        "branding": {
+            "logo": "images/rugby/premiership-womens-rugby/leicester-tigers.png"
+        },
+        "location": {
+            "county": "Leicestershire",
+            "stadium": "Mattioli Woods Welford Road Stadium",
+            "postcode": "LE2 7TR",
+            "latitude": 52.6243359767,
+            "longitude": -1.1329912171
+        },
+        "contact": {
+            "website": "https://www.leicestertigers.com/team/senior-womens",
+            "social_link": "https://www.instagram.com/tigerswomens/"
+        },
+        "attributes": {
+            "beginner_friendly": "No",
+            "youth_teams": "No",
+            "join_method": "Unknown"
+        }
+    },
+    {
+        "id": 113,
+        "sport": "Rugby Union",
+        "name": "Loughborough Lightning",
+        "league": "Premiership Women's Rugby",
+        "tier": 1,
+        "validated": "Yes",
+        "age_group": "Senior",
+        "branding": {
+            "logo": "images/rugby/premiership-womens-rugby/loughborough-lightning.png"
+        },
+        "location": {
+            "county": "Leicestershire",
+            "stadium": "DPD Stadium at Franklin's Gardens",
+            "postcode": "NN5 5AX",
+            "latitude": 52.2398020836,
+            "longitude": -0.9197881484
+        },
+        "contact": {
+            "website": "https://www.lightningrugby.co.uk/",
+            "social_link": "https://www.instagram.com/lightningrugby"
+        },
+        "attributes": {
+            "beginner_friendly": "No",
+            "youth_teams": "No",
+            "join_method": "Unknown"
+        }
+    },
+    {
+        "id": 114,
+        "sport": "Rugby Union",
+        "name": "Sale Sharks",
+        "league": "Premiership Women's Rugby",
+        "tier": 1,
+        "validated": "Yes",
+        "age_group": "Senior",
+        "branding": {
+            "logo": "images/rugby/premiership-womens-rugby/sale-sharks.png"
+        },
+        "location": {
+            "county": "Greater Manchester",
+            "stadium": "Morson Stadium",
+            "postcode": "M33 3WB",
+            "latitude": 53.4162161343,
+            "longitude": -2.3213630527
+        },
+        "contact": {
+            "website": "https://www.salesharks.com/sale-sharks-women/",
+            "social_link": "https://www.instagram.com/salesharkswomen/"
+        },
+        "attributes": {
+            "beginner_friendly": "No",
+            "youth_teams": "No",
+            "join_method": "Unknown"
+        }
+    },
+    {
+        "id": 115,
+        "sport": "Rugby Union",
+        "name": "Saracens",
+        "league": "Premiership Women's Rugby",
+        "tier": 1,
+        "validated": "Yes",
+        "age_group": "Senior",
+        "branding": {
+            "logo": "images/rugby/premiership-womens-rugby/saracens.png"
+        },
+        "location": {
+            "county": "Greater London",
+            "stadium": "StoneX Stadium",
+            "postcode": "NW4 1RL",
+            "latitude": 51.6031481545,
+            "longitude": -0.2234994355
+        },
+        "contact": {
+            "website": "https://saracens.com/women/",
+            "social_link": "https://www.instagram.com/saracenswomen"
+        },
+        "attributes": {
+            "beginner_friendly": "No",
+            "youth_teams": "No",
+            "join_method": "Unknown"
+        }
+    },
+    {
+        "id": 116,
+        "sport": "Rugby Union",
+        "name": "Trailfinders",
+        "league": "Premiership Women's Rugby",
+        "tier": 1,
+        "validated": "Yes",
+        "age_group": "Senior",
+        "branding": {
+            "logo": "images/rugby/premiership-womens-rugby/trailfinders.png"
+        },
+        "location": {
+            "county": "Greater London",
+            "stadium": "Trailfinders Sports Club",
+            "postcode": "W13 0DD",
+            "latitude": 51.5248496352,
+            "longitude": -0.329366089
+        },
+        "contact": {
+            "website": "https://ealingtrailfinders.com/",
+            "social_link": "https://www.instagram.com/trailfinderswomen/"
+        },
+        "attributes": {
+            "beginner_friendly": "No",
+            "youth_teams": "No",
+            "join_method": "Unknown"
+        }
+    },
+    {
+        "id": 117,
+        "sport": "Rugby Union",
+        "name": "Barnsley",
+        "league": "Championship North 1",
+        "tier": 2,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": "images/rugby/championship-north-1/barnsley.png"
+        },
+        "location": {
+            "county": "South Yorkshire",
+            "stadium": "Shaw Lane Sports Club",
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": "https://www.facebook.com/BarnsleyLadies/?ref=_xav_ig_profile_page_web#",
+            "social_link": "https://www.instagram.com/barnsleyladies_rufc/"
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 118,
+        "sport": "Rugby Union",
+        "name": "Blaydon Red Kites",
+        "league": "Championship North 2",
+        "tier": 3,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": "images/rugby/championship-north-1/blaydon-red-kites.png"
+        },
+        "location": {
+            "county": "Tyne and Wear",
+            "stadium": "Crow Trees Ground",
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": "https://www.facebook.com/BlaydonRedKitesRugby/?ref=_xav_ig_profile_page_web#",
+            "social_link": "https://www.instagram.com/blaydonredkites/"
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 119,
+        "sport": "Rugby Union",
+        "name": "Buckingham Swans",
+        "league": "Championship North 1",
+        "tier": 2,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": "images/rugby/championship-north-1/buckingham-swans.png"
+        },
+        "location": {
+            "county": "Buckinghamshire",
+            "stadium": "Floyd Field",
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": "https://www.pitchero.com/clubs/buckingham/teams/14292",
+            "social_link": "https://www.instagram.com/buckinghamswans/"
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 120,
+        "sport": "Rugby Union",
+        "name": "Bury St Edmunds",
+        "league": "Championship North 1",
+        "tier": 2,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": "images/rugby/championship-north-1/bury-st-edmunds.png"
+        },
+        "location": {
+            "county": "Suffolk",
+            "stadium": "Bury St Edmunds RUFC",
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": "https://www.bserugby.co.uk/teams/17875",
+            "social_link": "https://www.instagram.com/bserufc/"
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 121,
+        "sport": "Rugby Union",
+        "name": "Cheltenham Tigers",
+        "league": "Championship North 1",
+        "tier": 2,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": "images/rugby/championship-north-1/cheltenham-tigers.png"
+        },
+        "location": {
+            "county": "Gloucestershire",
+            "stadium": "Newlands Park",
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": "https://cheltenhamtigers.co.uk/teams/womens-rugby/the-womens-team/",
+            "social_link": "https://www.instagram.com/chelttigerswrfc/"
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 122,
+        "sport": "Rugby Union",
+        "name": "Kenilworth",
+        "league": "Championship North 1",
+        "tier": 2,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": "images/rugby/championship-north-1/kenilworth.png"
+        },
+        "location": {
+            "county": "Warwickshire",
+            "stadium": "Kenilworth Rugby Club",
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": "https://www.kenilworthrugby.co.uk/teams/kenilworth-women/458919/profile",
+            "social_link": "https://www.instagram.com/kenilworthwomensrugby/"
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 123,
+        "sport": "Rugby Union",
+        "name": "Lichfield",
+        "league": "Championship North 1",
+        "tier": 2,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": "images/rugby/championship-north-1/lichfield.png"
+        },
+        "location": {
+            "county": "Staffordshire",
+            "stadium": "Cooke Fields",
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": "https://www.facebook.com/LichladiesRFC/?locale=en_GB",
+            "social_link": "https://www.instagram.com/lichladiesrugby/"
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 124,
+        "sport": "Rugby Union",
+        "name": "Novocastrians",
+        "league": "Championship North 2",
+        "tier": 3,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": "images/rugby/championship-north-1/novocastrians.png"
+        },
+        "location": {
+            "county": "Newcastle upon Tyne",
+            "stadium": "Sutherland Park",
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": "https://www.novos.co.uk/teams/6745",
+            "social_link": "https://www.instagram.com/novoswrfc/"
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 125,
+        "sport": "Rugby Union",
+        "name": "Sale FC 1861",
+        "league": "Championship North 1",
+        "tier": 2,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": "images/rugby/championship-north-1/sale-fc.png"
+        },
+        "location": {
+            "county": "Cheshire",
+            "stadium": "Heywood Road",
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": "https://www.facebook.com/Sale1861Women/",
+            "social_link": "https://www.instagram.com/salefc1861women/"
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 126,
+        "sport": "Rugby Union",
+        "name": "West Park Leeds",
+        "league": "Championship North 1",
+        "tier": 2,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": "images/rugby/championship-north-1/west-park-leeds.png"
+        },
+        "location": {
+            "county": "West Yorkshire",
+            "stadium": "The Sycamores",
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": "https://westparkleeds.com/teams/womens-1st-xv-team/#team_info",
+            "social_link": "https://www.instagram.com/westparkleeds_women/"
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 127,
+        "sport": "Rugby Union",
+        "name": "Bath",
+        "league": "Championship South 1",
+        "tier": 2,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": "images/rugby/championship-south-1/bath.png"
+        },
+        "location": {
+            "county": "Somerset",
+            "stadium": "Bath Rugby Club",
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": "https://www.bathrugbyladies.co.uk/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGn5TBdY63R49e-_2LeJR9KQUDzvsTtdkEhS_InBRLwEgcWLam5vRUj8O-ESiw_aem_Nhs_HQ6BGTKzKPKKgN0vrg&brid=9PE7odGQscw_fLjh_ZUA8w",
+            "social_link": "https://www.instagram.com/bathrugbyladies/"
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 128,
+        "sport": "Rugby Union",
+        "name": "Exeter University II",
+        "league": "Championship South 1",
+        "tier": 2,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": "images/rugby/championship-south-1/exeter-university.png"
+        },
+        "location": {
+            "county": "Devon",
+            "stadium": "University of Exeter Sports Park",
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": "https://www.eurfc.co.uk/teams/228358",
+            "social_link": "https://www.instagram.com/eurfcwomen/"
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 129,
+        "sport": "Rugby Union",
+        "name": "Henley",
+        "league": "Championship South West 2",
+        "tier": 3,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": "images/rugby/championship-south-1/henley.png"
+        },
+        "location": {
+            "county": "Oxfordshire",
+            "stadium": "Dry Leas",
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": "https://henleyrugbyclub.co.uk/hawks_women/",
+            "social_link": "https://www.instagram.com/henleyhawkswomen/"
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 130,
+        "sport": "Rugby Union",
+        "name": "London Irish",
+        "league": null,
+        "tier": null,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": "images/rugby/championship-south-1/london-irish.png"
+        },
+        "location": {
+            "county": "Surrey",
+            "stadium": "Hazelwood Centre",
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": "https://www.liarfc.co.uk/teams/208852?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGnkPmRYow4ackg4gTXQi0reXBK6u0UFbaCYMPBel0oGWkK6v3h0edVjNrSkoc_aem_U0S5NXyUQvrG107NeYU8tA&brid=2tK4dJoDobJczAcAyljjXw",
+            "social_link": "https://www.instagram.com/londonirishwomens/"
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 131,
+        "sport": "Rugby Union",
+        "name": "North Bristol",
+        "league": "Championship South 1",
+        "tier": 2,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": "images/rugby/championship-south-1/north-bristol.png"
+        },
+        "location": {
+            "county": "Bristol",
+            "stadium": "North Bristol RFC",
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": "http://www.northbristolrfc.co.uk/ladies-first-xv.html",
+            "social_link": "https://www.instagram.com/northbristolladies/"
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 132,
+        "sport": "Rugby Union",
+        "name": "Old Albanian Saints",
+        "league": "Championship South 1",
+        "tier": 2,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": "images/rugby/championship-south-1/old-albanians.png"
+        },
+        "location": {
+            "county": "Hertfordshire",
+            "stadium": "Harpenden Road",
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": "https://www.oarugby.com/teams/274036",
+            "social_link": "https://www.instagram.com/oasaints/"
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 133,
+        "sport": "Rugby Union",
+        "name": "Richmond",
+        "league": "Championship South 1",
+        "tier": 2,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": "images/rugby/championship-south-1/richmond.png"
+        },
+        "location": {
+            "county": "Greater London",
+            "stadium": "Richmond Athletic Ground",
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": "https://www.richmondfc.co.uk/teams/254057",
+            "social_link": "https://www.instagram.com/richmondwomen/"
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 134,
+        "sport": "Rugby Union",
+        "name": "Sutton & Epsom",
+        "league": "Championship South East 2",
+        "tier": 3,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": "images/rugby/championship-south-1/sutton-and-epsom.png"
+        },
+        "location": {
+            "county": "Surrey",
+            "stadium": "Cuddington Court",
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": "https://www.suttonrugby.co.uk/ladies/",
+            "social_link": "https://www.instagram.com/suttonrugby/"
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 135,
+        "sport": "Rugby Union",
+        "name": "Thurrock",
+        "league": "Championship South 1",
+        "tier": 2,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": "images/rugby/championship-south-1/thurrock.png"
+        },
+        "location": {
+            "county": "Essex",
+            "stadium": "Long Lane",
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": "https://www.thurrockrfc.com/teams/155567",
+            "social_link": "https://www.instagram.com/thurrockladies/"
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 136,
+        "sport": "Rugby Union",
+        "name": "Trojans",
+        "league": "Championship South 1",
+        "tier": 2,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": "images/rugby/championship-south-1/trojans-1.png"
+        },
+        "location": {
+            "county": "Hampshire",
+            "stadium": "Trojans RFC",
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": "https://trojansfc.rfu.club/teams/trojans-women-i/5121/profile",
+            "social_link": "https://www.instagram.com/trojanswomensrugby/"
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 137,
+        "sport": "Rugby Union",
+        "name": "Bridgnorth Women",
+        "league": "Championship Midlands 2",
+        "tier": 3,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": "Shropshire",
+            "stadium": "Edgar Davies Ground",
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": "https://bridgnorthrfc.rfu.club/teams/bridgnorth-women/5012/profile",
+            "social_link": "https://www.instagram.com/bridgnorthwomensrfc/"
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 138,
+        "sport": "Rugby Union",
+        "name": "Cannock Lionesses Ladies",
+        "league": "Women's NC 1 Midlands (West)",
+        "tier": 4,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": "Staffordshire",
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 139,
+        "sport": "Rugby Union",
+        "name": "Long Eaton Women",
+        "league": "Championship Midlands 2",
+        "tier": 3,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": "Derbyshire",
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 140,
+        "sport": "Rugby Union",
+        "name": "Old Albanian Saints II",
+        "league": "Championship Midlands 2",
+        "tier": 3,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": "Hertfordshire",
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 141,
+        "sport": "Rugby Union",
+        "name": "Peterborough Women",
+        "league": "Women's NC 1 Midlands (East)",
+        "tier": 4,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": "Cambridgeshire",
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 142,
+        "sport": "Rugby Union",
+        "name": "Shelford Ladies",
+        "league": "Championship North 1",
+        "tier": 2,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": "Cambridgeshire",
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 143,
+        "sport": "Rugby Union",
+        "name": "Sudbury Ladies",
+        "league": "Championship Midlands 2",
+        "tier": 3,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": "Suffolk",
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 144,
+        "sport": "Rugby Union",
+        "name": "Sutton Coldfield Ladies",
+        "league": "Championship Midlands 2",
+        "tier": 3,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": "West Midlands",
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 145,
+        "sport": "Rugby Union",
+        "name": "Driffield Women",
+        "league": "Championship North 1",
+        "tier": 2,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 146,
+        "sport": "Rugby Union",
+        "name": "Beckenham Ladies",
+        "league": "Championship South 1",
+        "tier": 2,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 147,
+        "sport": "Rugby Union",
+        "name": "Ivybridge Women",
+        "league": "Championship South 1",
+        "tier": 2,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 148,
+        "sport": "Rugby Union",
+        "name": "Bedford Blues Women",
+        "league": "Championship Midlands 2",
+        "tier": 3,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 149,
+        "sport": "Rugby Union",
+        "name": "Birmingham Moseley Women",
+        "league": "Championship Midlands 2",
+        "tier": 3,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 150,
+        "sport": "Rugby Union",
+        "name": "Lincoln Ladies",
+        "league": "Championship Midlands 2",
+        "tier": 3,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 151,
+        "sport": "Rugby Union",
+        "name": "Sheffield Women",
+        "league": "Championship Midlands 2",
+        "tier": 3,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 152,
+        "sport": "Rugby Union",
+        "name": "Sheffield Tigers Women",
+        "league": "Championship Midlands 2",
+        "tier": 3,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 153,
+        "sport": "Rugby Union",
+        "name": "Bishop Auckland Ladies",
+        "league": "Championship North 2",
+        "tier": 3,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 154,
+        "sport": "Rugby Union",
+        "name": "Chester Devas Women",
+        "league": "Championship North 2",
+        "tier": 3,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 155,
+        "sport": "Rugby Union",
+        "name": "Halifax Ladies",
+        "league": "Championship North 2",
+        "tier": 3,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 156,
+        "sport": "Rugby Union",
+        "name": "Keswick Women",
+        "league": "Championship North 2",
+        "tier": 3,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 157,
+        "sport": "Rugby Union",
+        "name": "Liverpool St Helens Women",
+        "league": "Championship North 2",
+        "tier": 3,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 158,
+        "sport": "Rugby Union",
+        "name": "Manchester Women",
+        "league": "Championship North 2",
+        "tier": 3,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 159,
+        "sport": "Rugby Union",
+        "name": "Ryton Women",
+        "league": "Championship North 2",
+        "tier": 3,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 160,
+        "sport": "Rugby Union",
+        "name": "Sefton Ladies",
+        "league": "Championship North 2",
+        "tier": 3,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 161,
+        "sport": "Rugby Union",
+        "name": "Battersea Ironsides Women",
+        "league": "Championship South East 2",
+        "tier": 3,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 162,
+        "sport": "Rugby Union",
+        "name": "Dartford Valley Ladies",
+        "league": "Championship South East 2",
+        "tier": 3,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 163,
+        "sport": "Rugby Union",
+        "name": "Eton Manor Women",
+        "league": "Championship South East 2",
+        "tier": 3,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 164,
+        "sport": "Rugby Union",
+        "name": "Hackney Gladies",
+        "league": "Championship South East 2",
+        "tier": 3,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 165,
+        "sport": "Rugby Union",
+        "name": "Hammersmith & Fulham Women",
+        "league": "Championship South East 2",
+        "tier": 3,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 166,
+        "sport": "Rugby Union",
+        "name": "Hampstead Women+",
+        "league": "Championship South East 2",
+        "tier": 3,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 167,
+        "sport": "Rugby Union",
+        "name": "Heathfield & Waldron Women",
+        "league": "Championship South East 2",
+        "tier": 3,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 168,
+        "sport": "Rugby Union",
+        "name": "Hove Women",
+        "league": "Championship South East 2",
+        "tier": 3,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 169,
+        "sport": "Rugby Union",
+        "name": "Old Alleynian Women",
+        "league": "Championship South East 2",
+        "tier": 3,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 170,
+        "sport": "Rugby Union",
+        "name": "Bath Ladies United",
+        "league": "Championship South West 2",
+        "tier": 3,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 171,
+        "sport": "Rugby Union",
+        "name": "Cheltenham Tigers II",
+        "league": "Championship South West 2",
+        "tier": 3,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 172,
+        "sport": "Rugby Union",
+        "name": "Cullompton Ladies",
+        "league": "Championship South West 2",
+        "tier": 3,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 173,
+        "sport": "Rugby Union",
+        "name": "Guildford Gazelles Women",
+        "league": "Championship South West 2",
+        "tier": 3,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 174,
+        "sport": "Rugby Union",
+        "name": "Havant Women",
+        "league": "Championship South West 2",
+        "tier": 3,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 175,
+        "sport": "Rugby Union",
+        "name": "Launceston Ladies",
+        "league": "Championship South West 2",
+        "tier": 3,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 176,
+        "sport": "Rugby Union",
+        "name": "Newbury Women",
+        "league": "Championship South West 2",
+        "tier": 3,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
+    },
+    {
+        "id": 177,
+        "sport": "Rugby Union",
+        "name": "Okehampton Women",
+        "league": "Championship South West 2",
+        "tier": 3,
+        "validated": "No",
+        "age_group": "Senior",
+        "branding": {
+            "logo": null
+        },
+        "location": {
+            "county": null,
+            "stadium": null,
+            "postcode": null,
+            "latitude": null,
+            "longitude": null
+        },
+        "contact": {
+            "website": null,
+            "social_link": null
+        },
+        "attributes": {
+            "beginner_friendly": null,
+            "youth_teams": null,
+            "join_method": null
+        }
     }
 ]
