@@ -621,15 +621,17 @@ document.addEventListener('DOMContentLoaded', () => {
       panelBody.append(p);
     }
     if (locationSearch && Number.isFinite(clubDistance(club))) field("Approximate distance", `${clubDistance(club).toFixed(1)} miles`);
+    field('Sport', club.sport);
     field('League', club.league);
     field('Location', club.location?.county);
-    field('Stadium', club.location?.stadium);
+    // A home venue may be a stadium, sports hall, pitch or other facility.
+    field('Home venue', club.location?.stadium);
     link('Website', club.contact?.website, club.name);
-    link('Instagram', club.contact?.social_link, 'Visit');
+    link('Social media', club.contact?.social_link, 'Visit');
     field('Age Group', club.age_group, 'age-badge', 'ageGroup');
-    field('Beginner Friendly?', club.attributes?.beginner_friendly, 'beginner-badge', 'beginnerFriendly');
-    field('Youth Teams?', club.attributes?.youth_teams, 'youth-badge', 'youth');
-    field('Join Method', club.attributes?.join_method, 'join-method', 'joinMethod');
+    field('Beginner friendly?', club.attributes?.beginner_friendly, 'beginner-badge', 'beginnerFriendly');
+    field('Youth teams?', club.attributes?.youth_teams, 'youth-badge', 'youth');
+    field('How to join', club.attributes?.join_method, 'join-method', 'joinMethod');
 
     panel.classList.add('open');
   }
