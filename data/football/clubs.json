@@ -1132,10 +1132,10 @@
         },
         "location": {
             "county": "Devon",
-            "stadium": "Coach Road",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "stadium": "St James Park",
+            "postcode": "EX4 6PX",
+            "latitude": 50.730935666,
+            "longitude": -3.5211650027
         },
         "contact": {
             "website": "https://www.exetercountyfc.co.uk/fixture/list/1035",
@@ -1161,9 +1161,9 @@
         "location": {
             "county": "South Glamorgan",
             "stadium": "USW Sports Park",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "CF37 5UP",
+            "latitude": 51.5715992522,
+            "longitude": -3.2854953685
         },
         "contact": {
             "website": "https://gwaliaunited.com/",
@@ -1188,10 +1188,10 @@
         },
         "location": {
             "county": "Essex",
-            "stadium": "Parkside",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "stadium": "techsoc.com Stadium",
+            "postcode": "IG6 1NB",
+            "latitude": 51.5855425785,
+            "longitude": 0.0893752638
         },
         "contact": {
             "website": "https://hashtagunited.co.uk/list/women/",
@@ -1217,9 +1217,9 @@
         "location": {
             "county": "East Sussex",
             "stadium": "The Dripping Pan",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "BN7 2XA",
+            "latitude": 50.8692161038,
+            "longitude": 0.0124095807
         },
         "contact": {
             "website": "https://lewesfc.com/teams/womens-1st-team/",
@@ -1244,10 +1244,10 @@
         },
         "location": {
             "county": "Oxfordshire",
-            "stadium": "Court Place Farm",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "stadium": "MGroup Stadium",
+            "postcode": "OX3 0NQ",
+            "latitude": 51.774045975,
+            "longitude": -1.2276896571
         },
         "contact": {
             "website": "https://www.oufc.co.uk/fixture/list/960",
