@@ -14,7 +14,7 @@ SHEET_URL = (
 
 # Existing JSON file location
 ROOT = Path(__file__).resolve().parent.parent
-OUTPUT_FILE = ROOT / "data/football/clubs.json"
+OUTPUT_FILE = ROOT / "data/clubs.json"
 
 REQUIRED_COLUMNS = {
     "id", "sport", "name", "league", "age_group", "tier", "validated",

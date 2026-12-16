@@ -233,7 +233,7 @@ document.addEventListener('DOMContentLoaded', () => {
     status.textContent = 'Loading clubs…';
     retry.hidden = true;
     try {
-      const res = await fetch('data/football/clubs.json', {cache: 'no-cache'});
+      const res = await fetch('data/clubs.json', {cache: 'no-cache'});
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const data = await res.json();
       if (!Array.isArray(data) || !data.length) throw new Error('Invalid or empty database');
