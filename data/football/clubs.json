@@ -1273,9 +1273,9 @@
         "location": {
             "county": "Devon",
             "stadium": "Home Park",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "PL2 3DQ",
+            "latitude": 50.388268192,
+            "longitude": -4.1509085438
         },
         "contact": {
             "website": "https://www.pafc.co.uk/fixture/list/1104",
@@ -1301,9 +1301,9 @@
         "location": {
             "county": "Bedfordshire",
             "stadium": "Ledger Stadium",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "MK44 3LW",
+            "latitude": 52.1281891656,
+            "longitude": -0.4139157921
         },
         "contact": {
             "website": "https://www.realbedford.com/",
@@ -1328,10 +1328,10 @@
         },
         "location": {
             "county": "Hertfordshire",
-            "stadium": "Grosvenor Vale",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "stadium": "Vicarage Road Stadium",
+            "postcode": "WD18 0ER",
+            "latitude": 51.6499997832,
+            "longitude": -0.4015391244
         },
         "contact": {
             "website": "https://www.watfordfc.com/news#Women",
@@ -1356,10 +1356,10 @@
         },
         "location": {
             "county": "Lancashire",
-            "stadium": "Ewood Park",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "stadium": "Euxton Villa",
+            "postcode": "PR7 6HH",
+            "latitude": 53.676591129,
+            "longitude": -2.6946744964
         },
         "contact": {
             "website": "https://www.rovers.co.uk/club/women/",
@@ -1384,7 +1384,7 @@
         },
         "location": {
             "county": "Greater Manchester",
-            "stadium": "Park Road Stadium",
+            "stadium": null,
             "postcode": null,
             "latitude": null,
             "longitude": null
@@ -1413,9 +1413,9 @@
         "location": {
             "county": "County Durham",
             "stadium": "Moor Park",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "DH2 3RW",
+            "latitude": 54.8358380928,
+            "longitude": 1.5870529002
         },
         "contact": {
             "website": "https://www.chesterlestreettownfc.com/ladiesfixtures",
@@ -1440,10 +1440,10 @@
         },
         "location": {
             "county": "Lancashire",
-            "stadium": "Euxton Villa FC",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "stadium": "Euxton Villa",
+            "postcode": "PR7 6HH",
+            "latitude": 53.676591129,
+            "longitude": -2.6946744964
         },
         "contact": {
             "website": "https://chorleywomenfc.co.uk/",
@@ -1497,9 +1497,9 @@
         "location": {
             "county": "County Durham",
             "stadium": "Maiden Castle",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "DH1 3SE",
+            "latitude": 54.7677394855,
+            "longitude": -1.5579797808
         },
         "contact": {
             "website": "https://durhamwfc.co.uk/durham-cestria/",
@@ -1525,9 +1525,9 @@
         "location": {
             "county": "West Yorkshire",
             "stadium": "The Stafflex Arena",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "HD8 0WA",
+            "latitude": 53.6065477145,
+            "longitude": -1.7231982197
         },
         "contact": {
             "website": "https://www.htwfc.co.uk/",
@@ -1552,10 +1552,10 @@
         },
         "location": {
             "county": "West Yorkshire",
-            "stadium": "Bannister Prentice Stadium",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "stadium": "BD Community Stadium",
+            "postcode": "LS25 2PF",
+            "latitude": 53.7994864218,
+            "longitude": -1.3618093599
         },
         "contact": {
             "website": "https://www.leedsunited.com/en/matches/womens-team/fixtures",
@@ -1581,9 +1581,9 @@
         "location": {
             "county": "Stockton-on-Tees",
             "stadium": "The Norton Sports Complex",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "TS20 1PE",
+            "latitude": 54.5977264532,
+            "longitude": -1.3203762039
         },
         "contact": {
             "website": "https://www.nortonfcladies.co.uk/",
@@ -1608,10 +1608,10 @@
         },
         "location": {
             "county": "Greater Manchester",
-            "stadium": "Stockport Sports Village",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "stadium": "Park Road Stadium",
+            "postcode": "SK8 2AN",
+            "latitude": 53.3921952351,
+            "longitude": -2.2040610731
         },
         "contact": {
             "website": "https://stockportcountylfc.com/",
@@ -1636,10 +1636,10 @@
         },
         "location": {
             "county": "Greater Manchester",
-            "stadium": "Hollyhedge Park Community Stadium",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "stadium": "Avensure Community Stadium",
+            "postcode": "M22 4US",
+            "latitude": 53.393539894,
+            "longitude": -2.2465851319
         },
         "contact": {
             "website": "https://wythenshaweafc.com/teams/womans/womans-first/",
@@ -1664,10 +1664,10 @@
         },
         "location": {
             "county": "North Yorkshire",
-            "stadium": "University Of York Sports Centre",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "stadium": "Selby Town FC",
+            "postcode": "YO8 4BN",
+            "latitude": 53.7848693467,
+            "longitude": -1.0774214979
         },
         "contact": {
             "website": "https://www.yorkcityfootballclub.co.uk/teams/ladies",
@@ -1692,10 +1692,10 @@
         },
         "location": {
             "county": "South Yorkshire",
-            "stadium": "Sheffield Olympic Legacy Park Community Stadium",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "stadium": "Steel City Stadium",
+            "postcode": "S9 3TL",
+            "latitude": 53.3961192916,
+            "longitude": -1.4255040483
         },
         "contact": {
             "website": "https://www.pitchero.com/clubs/barnsleyladiesandjuniors/teams/81354",
@@ -1721,9 +1721,9 @@
         "location": {
             "county": "West Midlands",
             "stadium": "Amber Arena and Community Stadium",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "B73 5RY",
+            "latitude": 52.5417986732,
+            "longitude": -1.8418220471
         },
         "contact": {
             "website": "https://boldmerestmichaelsfc.co.uk/womens/",
@@ -1749,9 +1749,9 @@
         "location": {
             "county": "Worcestershire",
             "stadium": "King George V Playing Fields",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "WR9 0RZ",
+            "latitude": 52.2689681219,
+            "longitude": -2.1642265761
         },
         "contact": {
             "website": "https://harriers.co.uk/teams/women/",
@@ -1776,10 +1776,10 @@
         },
         "location": {
             "county": "West Midlands",
-            "stadium": "Leafield Athletic Ladies FC",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "stadium": "Castle Vale Stadium",
+            "postcode": "B35 7LQ",
+            "latitude": 52.5160701278,
+            "longitude": -1.7794100528
         },
         "contact": {
             "website": "https://www.leafieldathletic.co.uk/",
@@ -1832,10 +1832,10 @@
         },
         "location": {
             "county": "Northamptonshire",
-            "stadium": "PTS Academy Stadium",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "stadium": "O'Riordan Bond Stadium",
+            "postcode": "NN3 6FR",
+            "latitude": 52.2762099914,
+            "longitude": -0.8525300291
         },
         "contact": {
             "website": "https://www.ntfc.co.uk/teams/womens",
@@ -1860,10 +1860,10 @@
         },
         "location": {
             "county": "East Midlands",
-            "stadium": "Portland Centre",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "stadium": "Coronation Park",
+            "postcode": "NG16 3LQ",
+            "latitude": 53.0141525762,
+            "longitude": -1.2986142475
         },
         "contact": {
             "website": "https://www.nottscountywomenfc.co.uk/",
@@ -1888,10 +1888,10 @@
         },
         "location": {
             "county": "Cambridgeshire",
-            "stadium": "Abbey Lawn Stadium",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "stadium": "Pims Park",
+            "postcode": "PE1 3HA",
+            "latitude": 52.5945012,
+            "longitude": -0.2546987234
         },
         "contact": {
             "website": "https://www.theposh.com/news?category=All&field_tags_target_id=1374",
@@ -1917,9 +1917,9 @@
         "location": {
             "county": "Derbyshire",
             "stadium": "The Home of Football Stadium",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "S18 2GD",
+            "latitude": 53.3099359724,
+            "longitude": -1.4784684919
         },
         "contact": {
             "website": "https://sheffieldfc.com/teams/womens/",
@@ -1972,10 +1972,10 @@
         },
         "location": {
             "county": "West Midlands",
-            "stadium": "Coles Lane",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "stadium": "The Domino's Arena",
+            "postcode": "B72 1NL",
+            "latitude": 52.5562761343,
+            "longitude": -1.8194336704
         },
         "contact": {
             "website": "https://www.sctfc.com/teams/189528",
@@ -2001,9 +2001,9 @@
         "location": {
             "county": "Worcestershire",
             "stadium": "Sixways Stadium",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "WR3 8ZE",
+            "latitude": 52.2159905061,
+            "longitude": -2.1623721363
         },
         "contact": {
             "website": "https://www.wcwfc.co.uk/",
@@ -2028,10 +2028,10 @@
         },
         "location": {
             "county": "Oxfordshire",
-            "stadium": "The Northcourt",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "stadium": "Abingdon United FC",
+            "postcode": "OX14 1PL",
+            "latitude": 51.6821092883,
+            "longitude": -1.2749617662
         },
         "contact": {
             "website": "https://www.abingdonunitedfc.com/teams/189693",
@@ -2056,10 +2056,10 @@
         },
         "location": {
             "county": "Berkshire",
-            "stadium": "Racecourse Ground",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "stadium": "Ascot United FC",
+            "postcode": "SL5 7LJ",
+            "latitude": 51.4153776345,
+            "longitude": -0.6630920203
         },
         "contact": {
             "website": "https://ascotunited.net/team/seniors/ascot-united-women/",
@@ -2085,9 +2085,9 @@
         "location": {
             "county": "Dorset",
             "stadium": "Chapel Gate Football Centre",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "BH23 6BD",
+            "latitude": 50.7822102578,
+            "longitude": -1.8589427091
         },
         "contact": {
             "website": "https://bournemouthsportsfc.co.uk/teams/ladies-team/",
@@ -2113,9 +2113,9 @@
         "location": {
             "county": "Somerset",
             "stadium": "The Ethan Berry Pavillion",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "TA7 0ES",
+            "latitude": 51.1085361228,
+            "longitude": -2.9182309534
         },
         "contact": {
             "website": "http://bridgwaterunitedwfc.com/",
@@ -2141,9 +2141,9 @@
         "location": {
             "county": "Bristol",
             "stadium": "The Memorial Stadium",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "BS7 0BF",
+            "latitude": 51.4865692338,
+            "longitude": -2.58270597
         },
         "contact": {
             "website": "https://www.bristolrovers.co.uk/news?category=854&field_tags_target_id=All",
@@ -2169,9 +2169,9 @@
         "location": {
             "county": "Somerset",
             "stadium": "The AJN Stadium",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "BS31 2BE",
+            "latitude": 51.4191892575,
+            "longitude": -2.5078443351
         },
         "contact": {
             "website": "https://www.ktlfc.com/",
@@ -2196,10 +2196,10 @@
         },
         "location": {
             "county": "Berkshire",
-            "stadium": "York Road",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "stadium": "Maidenhead United FC",
+            "postcode": "SL6 1SF",
+            "latitude": 51.520028008,
+            "longitude": -0.7178740759
         },
         "contact": {
             "website": "https://www.maidenheadunitedfc.org/teams/mufc-women/",
@@ -2225,9 +2225,9 @@
         "location": {
             "county": "Devon",
             "stadium": "Erme Valley",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "PL21 9ES",
+            "latitude": 50.3830803639,
+            "longitude": -3.9246924018
         },
         "contact": {
             "website": null,
@@ -2253,9 +2253,9 @@
         "location": {
             "county": "Hampshire",
             "stadium": "John Jenkins Stadium",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "PO3 6LA",
+            "latitude": 50.8148485472,
+            "longitude": -1.0599237197
         },
         "contact": {
             "website": "https://moneyfieldsfootballclub.co.uk/matchday/matchday-guide/",
@@ -2309,9 +2309,9 @@
         "location": {
             "county": "Wiltshire",
             "stadium": "Nigel Eady County Ground",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "SN12ED",
+            "latitude": 51.5646659366,
+            "longitude": -1.7709197872
         },
         "contact": {
             "website": "https://www.swindontownfc.co.uk/teams/womens-first-team",
@@ -2364,10 +2364,10 @@
         },
         "location": {
             "county": "Greater London",
-            "stadium": "Actonians Sports Club",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "stadium": "Bedfont Sports Club",
+            "postcode": "TW14 8JA",
+            "latitude": 51.4603308444,
+            "longitude": -0.4282168448
         },
         "contact": {
             "website": "https://www.actonianslfc.com/",
@@ -2420,10 +2420,10 @@
         },
         "location": {
             "county": "Cambridgeshire",
-            "stadium": "Rowley Park",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "stadium": "Grange Road Stadium",
+            "postcode": "CB3 9BN",
+            "latitude": 52.2031185503,
+            "longitude": 0.1046763901
         },
         "contact": {
             "website": "https://www.cambridgeunited.com/fixture/list/844",
@@ -2449,9 +2449,9 @@
         "location": {
             "county": "Kent",
             "stadium": "Bauvill Stadium",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "ME4 6LR",
+            "latitude": 51.3686282591,
+            "longitude": 0.5205558677
         },
         "contact": {
             "website": "https://www.chathamtownfc.com/teams/womens/table/",
@@ -2505,9 +2505,9 @@
         "location": {
             "county": "Greater London",
             "stadium": "Champion Hill Stadium",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "SE22 8BD",
+            "latitude": 51.4613739492,
+            "longitude": -0.0839726066
         },
         "contact": {
             "website": "https://dulwichhamletfc.co.uk/fixtures/womens-fixtures-and-tickets",
@@ -2532,10 +2532,10 @@
         },
         "location": {
             "county": "Greater London",
-            "stadium": "Motspur Park",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "stadium": "Fulham FC Training Ground",
+            "postcode": "KT3 6PT",
+            "latitude": 51.3920719374,
+            "longitude": -0.2461723866
         },
         "contact": {
             "website": "https://www.fulhamfc.com/women/",
@@ -2561,9 +2561,9 @@
         "location": {
             "county": "Greater London",
             "stadium": "The Hive Stadium",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "HA8 6AG",
+            "latitude": 51.6027910376,
+            "longitude": -0.2916875176
         },
         "contact": {
             "website": "https://londonbeesfc.com/",
@@ -2589,9 +2589,9 @@
         "location": {
             "county": "Bedfordshire",
             "stadium": "Barton Rovers Football Club",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "MK45 4SD",
+            "latitude": 51.9964989844,
+            "longitude": -0.457008891
         },
         "contact": {
             "website": "https://www.lutontownladiesfc.co.uk/",
@@ -2617,9 +2617,9 @@
         "location": {
             "county": "Buckinghamshire",
             "stadium": "Stadium MK",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "MK1 1ST",
+            "latitude": 52.0097345044,
+            "longitude": -0.7335878258
         },
         "contact": {
             "website": "https://www.mkdons.com/teams/womens",
@@ -2645,9 +2645,9 @@
         "location": {
             "county": "Norfolk",
             "stadium": "The Nest",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "NR10 3AQ",
+            "latitude": 52.677626294,
+            "longitude": 1.2570765099
         },
         "contact": {
             "website": "https://www.canaries.co.uk/womens-team",
@@ -2673,9 +2673,9 @@
         "location": {
             "county": "Greater London",
             "stadium": "SkyEx Community Stadium",
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "postcode": "UB4 0SL",
+            "latitude": 51.5083894938,
+            "longitude": -0.3946582462
         },
         "contact": {
             "website": "https://www.qpr.co.uk/category/women",
@@ -2699,20 +2699,20 @@
             "logo": "images/football/fa-womens-national-league-division-one-north/fylde_ladies.webp"
         },
         "location": {
-            "county": null,
-            "stadium": null,
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "county": "Lancashire",
+            "stadium": "Kellamergh Park",
+            "postcode": "PR4 1TN",
+            "latitude": 53.7575980996,
+            "longitude": -2.9016036911
         },
         "contact": {
-            "website": null,
-            "social_link": null
+            "website": "https://www.afcfylde.co.uk/womens",
+            "social_link": "https://www.instagram.com/afc_fylde_women/"
         },
         "attributes": {
-            "beginner_friendly": null,
-            "youth_teams": null,
-            "join_method": null
+            "beginner_friendly": "Unknown",
+            "youth_teams": "Unknown",
+            "join_method": "Unknown"
         }
     },
     {
@@ -2727,20 +2727,20 @@
             "logo": "images/football/fa-womens-national-league-division-one-north/bradford_city.webp"
         },
         "location": {
-            "county": null,
-            "stadium": null,
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "county": "West Yorkshire",
+            "stadium": "Horsfall Community Stadium",
+            "postcode": "BD6 2NG",
+            "latitude": 53.7590182841,
+            "longitude": -1.7761531052
         },
         "contact": {
-            "website": null,
-            "social_link": null
+            "website": "https://www.bradfordcityafc.com/teams/womens",
+            "social_link": "https://www.instagram.com/bcafc_women/"
         },
         "attributes": {
-            "beginner_friendly": null,
-            "youth_teams": null,
-            "join_method": null
+            "beginner_friendly": "Unknown",
+            "youth_teams": "Unknown",
+            "join_method": "Unknown"
         }
     },
     {
@@ -2755,20 +2755,20 @@
             "logo": "images/football/fa-womens-national-league-division-one-north/thornaby.webp"
         },
         "location": {
-            "county": null,
-            "stadium": null,
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "county": "North Yorkshire",
+            "stadium": "Thornaby Football Club",
+            "postcode": "TS17 7JU",
+            "latitude": 54.5519217935,
+            "longitude": -1.2876120594
         },
         "contact": {
-            "website": null,
-            "social_link": null
+            "website": "https://www.thornabyfc.com/womens-team",
+            "social_link": "https://www.instagram.com/thornabyfc_/"
         },
         "attributes": {
-            "beginner_friendly": null,
-            "youth_teams": null,
-            "join_method": null
+            "beginner_friendly": "Unknown",
+            "youth_teams": "Unknown",
+            "join_method": "Unknown"
         }
     },
     {
@@ -2783,20 +2783,20 @@
             "logo": "images/football/fa-womens-national-league-division-one-midlands/chesterfield.webp"
         },
         "location": {
-            "county": null,
-            "stadium": null,
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "county": "Derbyshire",
+            "stadium": "Debdale Sports Park",
+            "postcode": "NG19 7NS",
+            "latitude": 53.1617570664,
+            "longitude": -1.203734921
         },
         "contact": {
-            "website": null,
-            "social_link": null
+            "website": "https://www.chesterfield-fc.co.uk/women",
+            "social_link": "https://www.instagram.com/chesterfieldfcw/"
         },
         "attributes": {
-            "beginner_friendly": null,
-            "youth_teams": null,
-            "join_method": null
+            "beginner_friendly": "Unknown",
+            "youth_teams": "Unknown",
+            "join_method": "Unknown"
         }
     },
     {
@@ -2811,20 +2811,20 @@
             "logo": "images/football/fa-womens-national-league-division-one-midlands/lye_town.webp"
         },
         "location": {
-            "county": null,
-            "stadium": null,
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "county": "West Midlands",
+            "stadium": "Lye Town FC",
+            "postcode": "DY9 7DH",
+            "latitude": 52.4579726463,
+            "longitude": -2.1206929388
         },
         "contact": {
-            "website": null,
-            "social_link": null
+            "website": "https://lyetownfc.net/women.php",
+            "social_link": "https://www.instagram.com/lyetownwomenfc/"
         },
         "attributes": {
-            "beginner_friendly": null,
-            "youth_teams": null,
-            "join_method": null
+            "beginner_friendly": "Unknown",
+            "youth_teams": "Unknown",
+            "join_method": "Unknown"
         }
     },
     {
@@ -2839,20 +2839,20 @@
             "logo": "images/football/fa-womens-national-league-division-one-south-east/dartford.webp"
         },
         "location": {
-            "county": null,
-            "stadium": null,
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "county": "Kent",
+            "stadium": "Princes Park Stadium",
+            "postcode": "DA1 1RT",
+            "latitude": 51.4367535873,
+            "longitude": 0.2306521644
         },
         "contact": {
-            "website": null,
-            "social_link": null
+            "website": "https://dartfordfc.com/teams/womens-team/",
+            "social_link": "https://www.instagram.com/dartfordfcwomen/"
         },
         "attributes": {
-            "beginner_friendly": null,
-            "youth_teams": null,
-            "join_method": null
+            "beginner_friendly": "Unknown",
+            "youth_teams": "Unknown",
+            "join_method": "Unknown"
         }
     },
     {
@@ -2867,20 +2867,20 @@
             "logo": "images/football/fa-womens-national-league-division-one-south-east/saltdean_united.webp"
         },
         "location": {
-            "county": null,
-            "stadium": null,
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "county": "East Sussex",
+            "stadium": "Hill Park Stadium",
+            "postcode": "BN2 8HJ",
+            "latitude": 50.8149538566,
+            "longitude": -0.0337153074
         },
         "contact": {
-            "website": null,
-            "social_link": null
+            "website": "https://www.saltdeanunited.co.uk/teams/first-team-womens/",
+            "social_link": "https://www.instagram.com/saltdeanwomenfc/"
         },
         "attributes": {
-            "beginner_friendly": null,
-            "youth_teams": null,
-            "join_method": null
+            "beginner_friendly": "Unknown",
+            "youth_teams": "Unknown",
+            "join_method": "Unknown"
         }
     },
     {
@@ -2895,20 +2895,20 @@
             "logo": "images/football/fa-womens-national-league-division-one-south-east/stevenage.webp"
         },
         "location": {
-            "county": null,
-            "stadium": null,
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "county": "Hertfordshire",
+            "stadium": "Herts FA County Ground",
+            "postcode": "SG6 2EN",
+            "latitude": 51.9770960926,
+            "longitude": -0.2084725149
         },
         "contact": {
-            "website": null,
-            "social_link": null
+            "website": "https://www.stevenagefc.com/teams/women",
+            "social_link": "https://www.instagram.com/stevenagefcw/"
         },
         "attributes": {
-            "beginner_friendly": null,
-            "youth_teams": null,
-            "join_method": null
+            "beginner_friendly": "Unknown",
+            "youth_teams": "Unknown",
+            "join_method": "Unknown"
         }
     },
     {
@@ -2923,20 +2923,20 @@
             "logo": "images/football/fa-womens-national-league-division-one-south-west/torquay_united.webp"
         },
         "location": {
-            "county": null,
-            "stadium": null,
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "county": "Devon",
+            "stadium": "Plainmoor Stadium",
+            "postcode": "TQ1 3PS",
+            "latitude": 50.4765428221,
+            "longitude": -3.5243290488
         },
         "contact": {
-            "website": null,
-            "social_link": null
+            "website": "https://torquayunited.com/team-type/womens-team/",
+            "social_link": "https://www.instagram.com/officialtuwfc/"
         },
         "attributes": {
-            "beginner_friendly": null,
-            "youth_teams": null,
-            "join_method": null
+            "beginner_friendly": "Unknown",
+            "youth_teams": "Unknown",
+            "join_method": "Unknown"
         }
     },
     {
@@ -2951,20 +2951,20 @@
             "logo": "images/football/fa-womens-national-league-division-one-south-west/wycombe_wanderers.webp"
         },
         "location": {
-            "county": null,
-            "stadium": null,
-            "postcode": null,
-            "latitude": null,
-            "longitude": null
+            "county": "Buckinghamshire",
+            "stadium": "The 1878 Stadium",
+            "postcode": "SL1 8JG",
+            "latitude": 51.5453438929,
+            "longitude": -0.6677233705
         },
         "contact": {
-            "website": null,
-            "social_link": null
+            "website": "https://www.wwfc.com/teams/womens-team",
+            "social_link": "https://www.instagram.com/wwfcwomen/"
         },
         "attributes": {
-            "beginner_friendly": null,
-            "youth_teams": null,
-            "join_method": null
+            "beginner_friendly": "Unknown",
+            "youth_teams": "Unknown",
+            "join_method": "Unknown"
         }
     }
 ]
