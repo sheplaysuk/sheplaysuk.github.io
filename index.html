@@ -15,6 +15,13 @@
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
     <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
 
+    <!-- Footer styling kept here so no stylesheet replacement is required. -->
+    <style>
+        .site-footer { margin-top: 40px; padding: 25px 20px; border-top: 1px solid #ddd; text-align: center; color: #4b5563; }
+        .footer-copyright { color: var(--primary); font-weight: 700; font-size: 0.95rem; margin-bottom: 12px; }
+        .footer-disclaimer { max-width: 900px; margin: 0 auto 8px; font-size: 0.8rem; line-height: 1.6; }
+        @media (max-width: 900px) { .site-footer { margin-top: 25px; padding: 20px 10px; } }
+    </style>
 </head>
 <body>
 <div class="announcement">
@@ -164,6 +171,19 @@
         </div>
     </aside>
 </div>
+<!-- Website footer and intellectual property disclaimer -->
+<footer class="site-footer">
+    <p class="footer-copyright">&copy; 2026 She Plays UK</p>
+    <p class="footer-disclaimer">
+        She Plays UK is an independent sports discovery platform and is not officially affiliated with,
+        endorsed by or sponsored by any featured club, league or governing body unless explicitly stated.
+    </p>
+    <p class="footer-disclaimer">
+        All club badges, logos and trademarks remain the property of their respective rights holders
+        and are displayed for identification purposes.
+    </p>
+</footer>
+
 <script src="js/main.js" defer></script>
 </body>
 </html>
