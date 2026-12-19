@@ -3505,7 +3505,7 @@
         "name": "Bath",
         "league": "Championship South 1",
         "tier": 2,
-        "validated": "No",
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/rugby/championship-south-1/bath.png"
@@ -3522,9 +3522,9 @@
             "social_link": "https://www.instagram.com/bathrugbyladies/"
         },
         "attributes": {
-            "beginner_friendly": null,
-            "youth_teams": null,
-            "join_method": null
+            "beginner_friendly": "Yes",
+            "youth_teams": "No",
+            "join_method": "Social Media"
         }
     },
     {
@@ -3533,7 +3533,7 @@
         "name": "Exeter University",
         "league": "Championship South 1",
         "tier": 2,
-        "validated": "No",
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/rugby/championship-south-1/exeter_university.png"
@@ -3550,9 +3550,9 @@
             "social_link": "https://www.instagram.com/eurfcwomen/"
         },
         "attributes": {
-            "beginner_friendly": null,
-            "youth_teams": null,
-            "join_method": null
+            "beginner_friendly": "Yes",
+            "youth_teams": "No",
+            "join_method": "University of Exeter student"
         }
     },
     {
@@ -3617,7 +3617,7 @@
         "name": "North Bristol",
         "league": "Championship South 1",
         "tier": 2,
-        "validated": "No",
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/rugby/championship-south-1/north_bristol.png"
@@ -3634,9 +3634,9 @@
             "social_link": "https://www.instagram.com/northbristolladies/"
         },
         "attributes": {
-            "beginner_friendly": null,
-            "youth_teams": null,
-            "join_method": null
+            "beginner_friendly": "Yes",
+            "youth_teams": "Yes",
+            "join_method": "Social Media"
         }
     },
     {
@@ -3645,7 +3645,7 @@
         "name": "Old Albanian Saints",
         "league": "Championship South 1",
         "tier": 2,
-        "validated": "No",
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/rugby/championship-south-1/old_albanians.png"
@@ -3662,9 +3662,9 @@
             "social_link": "https://www.instagram.com/oasaints/"
         },
         "attributes": {
-            "beginner_friendly": null,
-            "youth_teams": null,
-            "join_method": null
+            "beginner_friendly": "Yes",
+            "youth_teams": "Yes",
+            "join_method": "Email"
         }
     },
     {
@@ -3673,7 +3673,7 @@
         "name": "Richmond",
         "league": "Championship South 1",
         "tier": 2,
-        "validated": "No",
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/rugby/championship-south-1/richmond.png"
@@ -3690,9 +3690,9 @@
             "social_link": "https://www.instagram.com/richmondwomen/"
         },
         "attributes": {
-            "beginner_friendly": null,
-            "youth_teams": null,
-            "join_method": null
+            "beginner_friendly": "Yes",
+            "youth_teams": "Yes",
+            "join_method": "Email"
         }
     },
     {
@@ -3729,7 +3729,7 @@
         "name": "Thurrock",
         "league": "Championship South 1",
         "tier": 2,
-        "validated": "No",
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/rugby/championship-south-1/thurrock.png"
@@ -3746,9 +3746,9 @@
             "social_link": "https://www.instagram.com/thurrockladies/"
         },
         "attributes": {
-            "beginner_friendly": null,
-            "youth_teams": null,
-            "join_method": null
+            "beginner_friendly": "Yes",
+            "youth_teams": "Yes",
+            "join_method": "Turn up to training"
         }
     },
     {
@@ -3757,7 +3757,7 @@
         "name": "Trojans",
         "league": "Championship South 1",
         "tier": 2,
-        "validated": "No",
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/rugby/championship-south-1/trojans.png"
@@ -3782,7 +3782,7 @@
     {
         "id": 137,
         "sport": "Rugby Union",
-        "name": "Bridgnorth Women",
+        "name": "Bridgnorth",
         "league": "Championship Midlands 2",
         "tier": 3,
         "validated": "No",
@@ -3838,7 +3838,7 @@
     {
         "id": 139,
         "sport": "Rugby Union",
-        "name": "Long Eaton Women",
+        "name": "Long Eaton",
         "league": "Championship Midlands 2",
         "tier": 3,
         "validated": "No",
@@ -3950,7 +3950,7 @@
     {
         "id": 143,
         "sport": "Rugby Union",
-        "name": "Sudbury Ladies",
+        "name": "Sudbury",
         "league": "Championship Midlands 2",
         "tier": 3,
         "validated": "No",
@@ -3978,7 +3978,7 @@
     {
         "id": 144,
         "sport": "Rugby Union",
-        "name": "Sutton Coldfield Ladies",
+        "name": "Sutton Coldfield",
         "league": "Championship Midlands 2",
         "tier": 3,
         "validated": "No",
@@ -4037,7 +4037,7 @@
         "name": "Beckenham",
         "league": "Championship South 1",
         "tier": 2,
-        "validated": "No",
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/rugby/championship-south-1/beckenham.png"
@@ -4065,7 +4065,7 @@
         "name": "Ivybridge",
         "league": "Championship South 1",
         "tier": 2,
-        "validated": "No",
+        "validated": "Yes",
         "age_group": "Senior",
         "branding": {
             "logo": "images/rugby/championship-south-1/ivybridge.png"
@@ -4090,7 +4090,7 @@
     {
         "id": 148,
         "sport": "Rugby Union",
-        "name": "Bedford Blues Women",
+        "name": "Bedford Blues",
         "league": "Championship Midlands 2",
         "tier": 3,
         "validated": "No",
@@ -4118,7 +4118,7 @@
     {
         "id": 149,
         "sport": "Rugby Union",
-        "name": "Birmingham Moseley Women",
+        "name": "Birmingham Moseley",
         "league": "Championship Midlands 2",
         "tier": 3,
         "validated": "No",
@@ -4146,7 +4146,7 @@
     {
         "id": 150,
         "sport": "Rugby Union",
-        "name": "Lincoln Ladies",
+        "name": "Lincoln",
         "league": "Championship Midlands 2",
         "tier": 3,
         "validated": "No",
@@ -4174,7 +4174,7 @@
     {
         "id": 151,
         "sport": "Rugby Union",
-        "name": "Sheffield Women",
+        "name": "Sheffield",
         "league": "Championship Midlands 2",
         "tier": 3,
         "validated": "No",
@@ -4202,7 +4202,7 @@
     {
         "id": 152,
         "sport": "Rugby Union",
-        "name": "Sheffield Tigers Women",
+        "name": "Sheffield Tigers",
         "league": "Championship Midlands 2",
         "tier": 3,
         "validated": "No",
