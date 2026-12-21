@@ -2,9 +2,35 @@
 <html lang="en-gb">
 <head>
     <meta charset="UTF-8">
-    <title>She Plays UK</title>
+    <title>Find Women's Sports Clubs Near You | She Plays UK</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Discover women’s and girls’ sports clubs across the UK, whether you want to play, watch or support local sport.">
+    <meta name="description" content="Find women's and girls' sports clubs near you. Explore football and rugby union teams, discover opportunities to play, watch and support local sport.">
+    <!-- Search engine and social sharing metadata. -->
+    <link rel="canonical" href="https://sheplaysuk.co.uk/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="She Plays UK">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:url" content="https://sheplaysuk.co.uk/">
+    <meta property="og:title" content="Find Women's Sports Clubs Near You | She Plays UK">
+    <meta property="og:description" content="Find women's and girls' sports clubs near you. Explore football and rugby union teams, discover opportunities to play, watch and support local sport.">
+    <meta property="og:image" content="https://sheplaysuk.co.uk/images/she-plays-primary.png">
+    <meta property="og:image:alt" content="She Plays UK logo">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Find Women's Sports Clubs Near You | She Plays UK">
+    <meta name="twitter:description" content="Find women's and girls' sports clubs near you. Explore football and rugby union teams, discover opportunities to play, watch and support local sport.">
+    <meta name="twitter:image" content="https://sheplaysuk.co.uk/images/she-plays-primary.png">
+    <meta name="twitter:image:alt" content="She Plays UK logo">
+    <!-- Website identity structured data. -->
+    <script type="application/ld+json">
+    {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "She Plays UK",
+    "url": "https://sheplaysuk.co.uk/",
+    "description": "Find women's and girls' sports clubs near you. Explore football and rugby union teams, discover opportunities to play, watch and support local sport.",
+    "inLanguage": "en-GB"
+}
+    </script>
     <link rel="preload" href="css/style.css" as="style">
     <link rel="stylesheet" href="css/style.css">
     <link rel="icon" type="image/png" href="images/she-plays-primary.png">
@@ -17,6 +43,9 @@
 
     <!-- Footer styling kept here so no stylesheet replacement is required. -->
     <style>
+        /* Preserve the existing hero heading appearance after changing H2 to H1. */
+        .hero .hero-content h1 { margin: 15px 0; font-size: 32px; font-weight: 700; line-height: normal; }
+        @media (max-width: 900px) { .hero .hero-content h1 { font-size: 24px; line-height: 1.3; } }
         .site-footer { margin-top: 40px; padding: 25px 20px; border-top: 1px solid #ddd; text-align: center; color: #4b5563; }
         .footer-copyright { color: var(--primary); font-weight: 700; font-size: 0.95rem; margin-bottom: 12px; }
         .footer-disclaimer { max-width: 900px; margin: 0 auto 8px; font-size: 0.8rem; line-height: 1.6; }
@@ -30,7 +59,7 @@
 <header class="hero">
     <div class="hero-content">
         <img src="images/she-plays-primary.png" alt="She Plays UK logo" class="hero-logo">
-        <h2>Find your place in women’s sport</h2>
+        <h1>Find your place in women’s sport</h1>
         <p class="hero-text">
             From grassroots to elite sport, discover clubs across the UK to play, watch and support.
         </p>
