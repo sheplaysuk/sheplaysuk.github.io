@@ -102,7 +102,7 @@
             "longitude": -0.1911361478
         },
         "contact": {
-            "website": "https://www.chelseafc.com/en/matches/womens-team-fixtures-and-results",
+            "website": "https://www.chelseafc.com/en/chelsea-fc-women",
             "social_link": "https://www.instagram.com/chelseafcw"
         },
         "attributes": {
@@ -214,8 +214,8 @@
             "longitude": 0.021
         },
         "contact": {
-            "website": "https://www.londoncountylionesses.com/",
-            "social_link": "https://www.instagram.com/londoncountylionesses"
+            "website": "https://www.londoncitylionesses.com/",
+            "social_link": "https://www.instagram.com/londoncitylionesses"
         },
         "attributes": {
             "beginner_friendly": "No",
@@ -382,7 +382,7 @@
             "longitude": -2.6203341
         },
         "contact": {
-            "website": "https://www.bcfc.co.uk/match-centre/teams/bristol-city-women/fixtures/",
+            "website": "https://bristolcitywomenfc.com/",
             "social_link": "https://www.instagram.com/bristolcitywomensfc"
         },
         "attributes": {
@@ -1138,7 +1138,7 @@
             "longitude": -3.5211650027
         },
         "contact": {
-            "website": "https://www.exetercountyfc.co.uk/fixture/list/1035",
+            "website": "https://www.exetercityfc.co.uk/fixture/list/1035",
             "social_link": "https://www.instagram.com/exetercitywomensfc/"
         },
         "attributes": {
@@ -1222,7 +1222,7 @@
             "longitude": 0.0124095807
         },
         "contact": {
-            "website": "https://lewesfc.com/teams/womens-1st-team/",
+            "website": "https://lewesfc.com/fixtures/women/",
             "social_link": "https://www.instagram.com/lewesfcwomen"
         },
         "attributes": {
@@ -1559,7 +1559,7 @@
         },
         "contact": {
             "website": "https://www.leedsunited.com/en/matches/womens-team/fixtures",
-            "social_link": null
+            "social_link": "https://www.instagram.com/lufcwomen/"
         },
         "attributes": {
             "beginner_friendly": "Unknown",
@@ -1614,7 +1614,7 @@
             "longitude": -2.2040610731
         },
         "contact": {
-            "website": "https://stockportcountylfc.com/",
+            "website": "https://www.stockportcounty.com/club/women",
             "social_link": "https://www.instagram.com/stockportcountylfc/"
         },
         "attributes": {
@@ -1754,7 +1754,7 @@
             "longitude": -2.1642265761
         },
         "contact": {
-            "website": "https://harriers.co.uk/teams/women/",
+            "website": "https://harriers.co.uk/matches?tab=fixtures&team=women-s-first-team",
             "social_link": "https://www.instagram.com/harrierswomen/"
         },
         "attributes": {
@@ -1906,7 +1906,7 @@
     {
         "id": 69,
         "sport": "Football",
-        "name": "Sheffield",
+        "name": "Sheffield FC",
         "league": "FA Women's National League - Division One Midlands",
         "tier": 4,
         "validated": "Yes",
@@ -1922,7 +1922,7 @@
             "longitude": -1.4784684919
         },
         "contact": {
-            "website": "https://sheffieldfc.com/teams/womens/",
+            "website": "https://www.sheffieldfc.com/",
             "social_link": "https://www.instagram.com/sfc_women/"
         },
         "attributes": {
@@ -1978,7 +1978,7 @@
             "longitude": -1.8194336704
         },
         "contact": {
-            "website": "https://www.sctfc.com/teams/189528",
+            "website": "https://www.sctfc.com/",
             "social_link": "https://www.instagram.com/sctfcwomen/"
         },
         "attributes": {
@@ -2230,7 +2230,7 @@
             "longitude": -3.9246924018
         },
         "contact": {
-            "website": null,
+            "website": "https://www.facebook.com/MarineAcademyPlymouthLFC/?locale=en_GB",
             "social_link": "https://www.instagram.com/maplfc/?hl=en"
         },
         "attributes": {
@@ -3630,7 +3630,7 @@
             "longitude": -2.5732654549
         },
         "contact": {
-            "website": "http://www.northbristolrfc.co.uk/ladies-first-xv.html",
+            "website": "https://www.northbristolrfc.co.uk/ladies-fixtures--results.html",
             "social_link": "https://www.instagram.com/northbristolladies/"
         },
         "attributes": {
