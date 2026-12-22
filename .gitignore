@@ -19,3 +19,6 @@ _site/
 # Environment variables
 .env
 .env.*
+
+# Website audit reports
+/audit/
